@@ -1,0 +1,1744 @@
+{
+  "meta": {
+    "siteName": "WildLens",
+    "defaultTitle": "WildLens · 野生動物攝影與觀察紀錄",
+    "description": "WildLens 是為野生動物攝影者建立的觀察紀錄平台：以物種、時間與地點整理每一件作品，提供分布地圖、光線規劃與社群鑑定，並預設保護敏感物種的位置。",
+    "tagline": "野生動物攝影者的野外筆記本"
+  },
+  "common": {
+    "save": "儲存",
+    "saving": "儲存中…",
+    "saveChanges": "儲存變更",
+    "cancel": "取消",
+    "delete": "刪除",
+    "edit": "編輯",
+    "back": "返回",
+    "close": "關閉",
+    "confirm": "確定",
+    "leave": "離開",
+    "publish": "發佈",
+    "loading": "載入中…",
+    "loadMore": "載入更多",
+    "retry": "重新載入",
+    "search": "搜尋",
+    "clearSearch": "清除搜尋",
+    "clearFilters": "清除篩選",
+    "all": "全部",
+    "latest": "最新",
+    "popular": "熱門",
+    "viewAll": "查看全部",
+    "optional": "選填",
+    "remove": "移除",
+    "copyLink": "複製連結",
+    "linkCopied": "已複製連結",
+    "copyFailed": "無法複製連結",
+    "more": "更多",
+    "pleaseWait": "請稍候…",
+    "official": "官方",
+    "edited": "已編輯",
+    "remaining": "{n} / {max}",
+    "pagination": "分頁",
+    "clear": "清除",
+    "listSep": "、"
+  },
+  "nav": {
+    "main": "主要導覽",
+    "home": "首頁",
+    "articles": "文章",
+    "explore": "探索",
+    "species": "圖鑑",
+    "gallery": "照片牆",
+    "community": "社群",
+    "feed": "追蹤動態",
+    "skipToContent": "跳到主要內容",
+    "openMenu": "開啟選單",
+    "closeMenu": "關閉選單",
+    "mobileMenu": "行動版選單",
+    "share": "分享",
+    "shareMenu": {
+      "photo": "上傳觀察紀錄",
+      "photoHint": "照片、物種與拍攝地點",
+      "post": "發起討論",
+      "postHint": "提問或分享拍攝經驗",
+      "poll": "發起投票",
+      "pollHint": "徵詢社群意見",
+      "trip": "發起外拍",
+      "tripHint": "設定集合地點、時間與目標物種",
+      "outing": "上傳野外日誌",
+      "outingHint": "一次拖入整張記憶卡的照片，依時間與地點分成外出與觀察"
+    },
+    "account": "帳號選單",
+    "myPage": "我的頁面",
+    "bookmarks": "我的收藏",
+    "settings": "帳號設定",
+    "signIn": "登入",
+    "signUp": "註冊",
+    "signOut": "登出",
+    "signedOut": "已登出",
+    "language": "語言"
+  },
+  "footer": {
+    "intro": "野生動物攝影者與自然觀察者的野外筆記本。<br>記錄、探索、守護。",
+    "explore": "探索",
+    "about": "關於",
+    "featured": "精選文章",
+    "map": "探索地圖",
+    "guide": "物種圖鑑",
+    "gallery": "照片牆",
+    "community": "討論區",
+    "aboutUs": "關於 WildLens",
+    "guidelines": "社群守則與拍攝倫理",
+    "terms": "服務條款",
+    "privacy": "隱私權政策",
+    "rights": "© 2024–{year} WildLens. 保留所有權利。",
+    "challenges": "主題挑戰",
+    "trips": "外拍活動"
+  },
+  "time": {
+    "left": "剩 {d}",
+    "ended": "已截止",
+    "justNow": "剛剛",
+    "minutes": "{n} 分",
+    "hours": "{n} 小時",
+    "days": "{n} 天"
+  },
+  "home": {
+    "pillars": {
+      "record": {
+        "title": "記錄",
+        "line": "自動讀取 EXIF 拍攝資料，以物種、時間與地點建立觀察紀錄。"
+      },
+      "explore": {
+        "title": "探索",
+        "line": "透過分布地圖、熱點與光線規劃，安排每一次野外拍攝。"
+      },
+      "protect": {
+        "title": "守護",
+        "line": "敏感物種的位置自動模糊處理，避免作品成為棲地的威脅。"
+      }
+    },
+    "inSeason": {
+      "eyebrow": "In Season",
+      "title": "{month}各地常見物種",
+      "desc": "依觀察紀錄統計本月記錄次數最多的物種。南北半球季節相反，各地區分開計算，月份以當地時間為準。",
+      "records": "本月 {n} 筆紀錄"
+    },
+    "stories": {
+      "eyebrow": "Stories",
+      "title": "最新文章",
+      "all": "所有文章"
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "鏡頭下的野生世界",
+      "desc": "社群成員的近期觀察紀錄，均標記物種與拍攝地點，可於探索地圖中檢視分布。",
+      "map": "地圖",
+      "wall": "照片牆"
+    },
+    "guide": {
+      "eyebrow": "Field Guide",
+      "title": "社群圖鑑",
+      "desc": "每一筆標記物種的觀察都會收錄進圖鑑，逐步累積各物種的出現季節與分布。",
+      "all": "完整圖鑑"
+    },
+    "community": {
+      "eyebrow": "Community",
+      "title": "討論區",
+      "all": "前往討論區"
+    },
+    "join": {
+      "title": "加入 WildLens",
+      "desc": "建立個人觀察紀錄與物種名錄，參與社群鑑定、作品講評與主題挑戰。",
+      "cta": "免費註冊"
+    },
+    "hero": {
+      "eyebrow": "野生動物攝影者的野外筆記本",
+      "title": "每一張照片，\n都是一筆觀察。",
+      "desc": "以物種、時間與地點整理每一件作品；在地圖上掌握物種分布與光線條件，並與其他攝影者交流鑑定與拍攝經驗。敏感物種的位置，預設受到保護。",
+      "ctaJoin": "建立帳號",
+      "ctaUpload": "上傳觀察紀錄",
+      "ctaExplore": "探索地圖"
+    }
+  },
+  "articles": {
+    "eyebrow": "Stories",
+    "title": "文章",
+    "desc": "野外故事、攝影技巧與保育議題——由 WildLens 編輯部整理撰寫。",
+    "searchPlaceholder": "搜尋文章標題…",
+    "loadFailed": "文章載入失敗",
+    "noMatch": "找不到符合的文章",
+    "noMatchHint": "請嘗試其他關鍵字或標籤。",
+    "empty": "目前還沒有文章",
+    "all": "所有文章",
+    "minutes": "約 {n} 分鐘",
+    "reads": "{n} 次閱讀",
+    "liked": "這篇文章對你有幫助嗎？",
+    "related": "延伸閱讀",
+    "notFound": "找不到這篇文章",
+    "notFoundHint": "此文章可能已移除或尚未發佈。",
+    "backToList": "回到文章列表",
+    "availableIn": "本文有中文版：",
+    "readTranslation": "閱讀中文版",
+    "onlyIn": "本文目前只有{lang}版本。"
+  },
+  "explore": {
+    "eyebrow": "Explore",
+    "title": "探索地圖",
+    "searchPlaceholder": "搜尋標題或地點…",
+    "filters": "篩選物種與季節",
+    "filtered": "已篩選",
+    "inView": "目前畫面中有 {n} 張照片 · 共 {total} 張",
+    "emptyArea": "此範圍內沒有觀察紀錄。<br>可移動或縮放地圖檢視其他區域。",
+    "list": "列表（{n}）",
+    "closeList": "關閉列表",
+    "loadFailed": "地圖載入失敗，請稍後再試。",
+    "viewPhoto": "檢視觀察紀錄 →",
+    "fuzzed": "位置已模糊化（約 10 公里）",
+    "metaDesc": "在地圖上檢視野生動物觀察紀錄、熱點與光線條件，規劃野外拍攝。",
+    "tabs": {
+      "list": "觀察",
+      "scout": "場勘",
+      "trips": "外拍",
+      "places": "地點"
+    },
+    "layers": {
+      "points": "觀察點",
+      "heat": "熱度圖",
+      "places": "地點"
+    },
+    "lightFilter": "拍攝光線",
+    "scout": {
+      "button": "場勘模式",
+      "clickMap": "點選地圖上的位置…",
+      "clickMapHint": "點選地圖上的位置，產生該區域的場勘報告",
+      "emptyTitle": "場勘報告",
+      "emptyText": "在地圖上選擇地點，即可檢視周邊的觀察紀錄、物種、出現月份與時段，以及當日光線。",
+      "pick": "在地圖上選擇地點",
+      "radius": "半徑",
+      "records": "筆觀察",
+      "species": "物種",
+      "photographers": "攝影者",
+      "noRecords": "此範圍內尚無公開的觀察紀錄。",
+      "whenHours": "出現時段",
+      "whenHoursHint": "依太陽時計算；背景色代表夜間、藍調、黃金時刻與白天。",
+      "whenMonths": "出現月份",
+      "bestMonth": "最常被記錄的月份：{m}",
+      "speciesHere": "周邊物種",
+      "nRecords": "{n} 筆",
+      "lenses": "常用鏡頭",
+      "planTrip": "以此地點發起外拍",
+      "report": "場勘報告",
+      "privacy": "只統計精確位置公開的觀察；敏感物種與模糊、隱藏位置的紀錄一律不計入，避免洩漏牠們的棲地。",
+      "insidePlace": "這個位置在「{name}」範圍內，開啟地點頁查看完整資料"
+    },
+    "tripsHint": "近期外拍活動，集合地點標示於地圖上。",
+    "allTrips": "所有外拍活動",
+    "placesHint": "經整理的拍攝地點，附各月份物種、拍攝窗口與交通資訊。",
+    "allAreas": "全部"
+  },
+  "species": {
+    "eyebrow": "Field Guide",
+    "title": "物種圖鑑",
+    "desc": "社群觀察紀錄所涵蓋的物種，含保育等級、出現季節與分布。",
+    "searchPlaceholder": "中文名、學名或英文名…",
+    "sortPopular": "紀錄最多",
+    "sortName": "名稱",
+    "loadFailed": "圖鑑載入失敗",
+    "noMatch": "找不到符合的物種",
+    "noMatchHint": "請嘗試其他關鍵字或分類。",
+    "records": "{n} 筆紀錄",
+    "sensitiveTip": "敏感物種：位置會自動模糊",
+    "notFound": "找不到這個物種",
+    "back": "物種圖鑑",
+    "sensitiveNotice": "這是<b>敏感物種</b>（IUCN {status}）。為了避免棲地被過度打擾，所有紀錄在地圖上都只會顯示約 10 公里範圍的模糊位置。",
+    "recordsLabel": "筆紀錄",
+    "observers": "位觀察者",
+    "distribution": "分布地圖 →",
+    "distributionHint": "在探索地圖查看",
+    "firstSeen": "最早紀錄 {date}",
+    "lastSeen": "最近一次 {date}",
+    "season": "出沒季節",
+    "peak": "最常在 <b>{months}</b> 被記錄",
+    "monthlyAria": "各月份觀察筆數",
+    "community": "社群紀錄",
+    "iSawIt": "上傳此物種的觀察",
+    "noRecords": "尚無此物種的觀察紀錄",
+    "noRecordsHint": "上傳觀察時標記此物種，紀錄即會收錄於此。",
+    "groups": {
+      "BIRD": "鳥類",
+      "MAMMAL": "哺乳類",
+      "REPTILE": "爬蟲類",
+      "AMPHIBIAN": "兩棲類",
+      "FISH": "魚類",
+      "INSECT": "昆蟲",
+      "OTHER": "其他"
+    },
+    "status": {
+      "LC": "無危",
+      "NT": "近危",
+      "VU": "易危",
+      "EN": "瀕危",
+      "CR": "極危"
+    },
+    "statusTitle": "IUCN 紅皮書：{label}（{code}）",
+    "picker": {
+      "placeholder": "搜尋物種：中文名、學名或英文名…",
+      "remove": "移除物種",
+      "notFound": "找不到「{q}」。可先不標記物種，交由社群鑑定。",
+      "sensitive": "敏感物種"
+    },
+    "areaRecords": "{n} 筆紀錄",
+    "areaPeak": "高峰 {months}",
+    "areaNote": "各地區分開統計，月份以當地時間為準；南北半球的季節相反。",
+    "lastSeenLabel": "最近一筆",
+    "data": "紀錄期間",
+    "taxonomy": {
+      "breadcrumb": "分類位置",
+      "title": "分類",
+      "order": "目",
+      "family": "科",
+      "browseFamily": "瀏覽{family}的物種"
+    },
+    "id": {
+      "title": "辨識",
+      "compareHint": "與外觀相近的物種並排比較；點選可前往該物種頁。",
+      "thisSpecies": "本種"
+    },
+    "guide": {
+      "title": "拍攝指南",
+      "hint": "由社群紀錄計算，不含圈養個體；未達最低筆數的項目不顯示。",
+      "months": "出現月份",
+      "hours": "出現時段",
+      "hoursHint": "當地太陽時，{n} 筆可公開地點的紀錄",
+      "focal": "常用焦段",
+      "focalHint": "{n} 筆含焦段資料的紀錄",
+      "median": "中位數 {mm}mm",
+      "places": "紀錄最多的地點",
+      "sensitive": "敏感物種不顯示出現時段與地點。"
+    },
+    "related": {
+      "outings": "提到這個物種的野外日誌",
+      "articles": "相關文章"
+    },
+    "map": {
+      "title": "分布",
+      "points": "點的大小代表紀錄筆數；模糊位置的紀錄以約 10 公里格的中心顯示。",
+      "grid": "敏感物種只以 {deg}° 格網顯示，不標出紀錄點。",
+      "explore": "在探索地圖查看"
+    },
+    "family": {
+      "label": "依科篩選",
+      "all": "所有科",
+      "clear": "清除"
+    }
+  },
+  "quality": {
+    "CONFIRMED": "社群確認",
+    "NEEDS_ID": "待鑑定",
+    "CASUAL": "一般紀錄",
+    "hint": {
+      "CONFIRMED": "至少兩位觀察者同意此物種鑑定",
+      "NEEDS_ID": "尚待社群確認物種",
+      "CASUAL": "缺少拍攝時間或位置未公開，不列入研究等級資料"
+    }
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "照片牆",
+    "desc": "社群成員的野生動物觀察紀錄，可依物種、器材與鑑定狀態瀏覽。",
+    "mapMode": "地圖模式",
+    "share": "上傳觀察",
+    "searchPlaceholder": "搜尋動物、地點…",
+    "count": "{n} 張照片",
+    "needsId": "待鑑定",
+    "loadFailed": "照片載入失敗",
+    "noMatch": "找不到符合的照片",
+    "noMatchHint": "請調整搜尋或篩選條件。",
+    "empty": "目前沒有觀察紀錄",
+    "emptyHint": "",
+    "views": {
+      "latest": "最新",
+      "popular": "熱門",
+      "needs-id": "待鑑定",
+      "critique": "徵求講評"
+    },
+    "emptyViews": {
+      "latest": "目前沒有觀察紀錄",
+      "popular": "目前沒有觀察紀錄",
+      "needs-id": "目前沒有待鑑定的觀察紀錄",
+      "critique": "目前沒有徵求講評的作品"
+    },
+    "needsIdIntro": "這些觀察尚未取得社群一致的物種鑑定。鑑定模式可逐張檢視照片與拍攝資料，並直接提出鑑定。",
+    "identifyMode": "進入鑑定模式",
+    "critiqueIntro": "作者希望獲得構圖、光線、對焦與時機四個面向的回饋。講評時請具體說明理由。",
+    "equipment": "器材",
+    "allEquipment": "所有器材",
+    "bodies": "機身",
+    "lenses": "鏡頭",
+    "shotWithLens": "使用鏡頭",
+    "shotWithBody": "使用機身",
+    "challengeBanner": {
+      "open": "主題挑戰 · 投稿中",
+      "voting": "主題挑戰 · 投票中"
+    },
+    "atPlace": "地點",
+    "activities": "活動",
+    "allActivities": "所有主題挑戰",
+    "wallDesc": "會員在野外拍下的作品。"
+  },
+  "photo": {
+    "notFound": "找不到這張照片",
+    "notFoundHint": "此紀錄可能已被作者刪除。",
+    "backToGallery": "回到照片牆",
+    "loadFailed": "載入失敗",
+    "fullscreen": "全螢幕檢視",
+    "prev": "上一張",
+    "next": "下一張",
+    "nth": "第 {n} 張",
+    "takenAt": "{date} 拍攝",
+    "hiddenLocation": "作者選擇不公開拍攝位置",
+    "exploreOnMap": "在地圖上探索",
+    "fuzzedOwner": "其他人只會看到約 10 公里範圍的模糊位置",
+    "fuzzedViewer": "為保護動物，位置已模糊化至約 10 公里範圍",
+    "publishedOn": "發佈於 {date}",
+    "moreBy": "{name} 的更多作品",
+    "deleteTitle": "刪除這則觀察紀錄？",
+    "deleteMessage": "照片、留言、鑑定與按讚紀錄都會一併刪除，且無法復原。",
+    "deleted": "已刪除觀察紀錄",
+    "fieldData": "野外紀錄",
+    "fromTrip": "拍攝於外拍活動：{title}",
+    "zoomHint": "點擊放大檢視細節",
+    "takenAtLocal": "{date} 拍攝（當地時間 {zone}）",
+    "captive": "圈養或人工飼育個體",
+    "captiveHint": "不計入分布與地點統計。",
+    "place": "地點",
+    "moreAt": "{name}的其他觀察",
+    "fromOuting": "野外日誌：{title}"
+  },
+  "identify": {
+    "title": "物種鑑定",
+    "desc": "提出你的物種鑑定。兩位以上觀察者意見一致時，紀錄即列為社群確認。",
+    "suggest": "提出鑑定",
+    "update": "更新我的鑑定",
+    "withdraw": "撤回",
+    "commentPlaceholder": "鑑定依據（選填），例如：嘴型、羽色、棲地…",
+    "submit": "送出鑑定",
+    "submitted": "已送出鑑定",
+    "withdrawn": "已撤回鑑定",
+    "agrees": "同意",
+    "differs": "不同意見",
+    "none": "還沒有人提出鑑定。",
+    "signIn": "登入後即可協助鑑定"
+  },
+  "photoForm": {
+    "eyebrow": "Share",
+    "titleNew": "新增觀察紀錄",
+    "titleEdit": "編輯觀察紀錄",
+    "intro": "標記物種與拍攝地點後，紀錄會收錄於物種圖鑑與探索地圖。",
+    "noPermission": "你沒有編輯這則紀錄的權限",
+    "photos": "照片",
+    "photosHint": "第一張會作為封面，可用箭頭調整順序。會自動讀取相片中的拍攝時間、地點與相機設定。",
+    "autofilled": "已從相片自動帶入：{fields}，可在下方修改。",
+    "fields": {
+      "takenAt": "拍攝時間",
+      "location": "拍攝地點",
+      "camera": "相機資訊"
+    },
+    "observation": "觀察內容",
+    "species": "物種（選填，但強烈建議）",
+    "speciesHint": "標記後，紀錄會收錄於物種圖鑑與你的物種名錄，並開放社群協助確認。",
+    "titleLabel": "標題",
+    "titlePlaceholder": "例如：雪地邊的赤狐",
+    "story": "觀察描述",
+    "storyPlaceholder": "拍攝情境、動物行為、棲地狀況等",
+    "takenAt": "拍攝時間",
+    "camera": "相機資訊",
+    "cameraEmpty": "上傳含 EXIF 的相片會自動帶入",
+    "location": "拍攝地點",
+    "precision": "位置公開程度",
+    "sensitiveLocked": "{name}是敏感物種，為了保護牠的棲地，位置不能精確公開。",
+    "ethics": "我已確認拍攝過程沒有餵食、誘拍或干擾野生動物，並遵守<a href=\"{href}\" target=\"_blank\">社群守則</a>。",
+    "ethicsRequired": "請確認拍攝倫理守則",
+    "published": "觀察紀錄已發佈",
+    "updated": "紀錄已更新",
+    "errors": {
+      "images": "請至少上傳 1 張照片",
+      "titleMin": "標題至少 2 個字",
+      "titleMax": "標題最多 40 字",
+      "descMin": "描述至少 10 個字",
+      "descMax": "描述最多 1000 字",
+      "future": "拍攝時間不能在未來",
+      "pickLocation": "請在地圖上選擇拍攝地點",
+      "locationName": "請填寫地點名稱"
+    },
+    "critique": "徵求講評",
+    "critiqueHint": "開放其他攝影者就構圖、光線、對焦與時機評分，並提出具體建議。",
+    "trip": "加入外拍活動相簿",
+    "tripHint": "於你參加的外拍活動中拍攝的作品，可收錄於活動相簿。",
+    "noTrip": "不加入",
+    "recordAndRights": "紀錄性質與授權",
+    "captive": "圈養或人工飼育個體",
+    "captiveHint": "動物園、保育中心或收容機構中的個體。不計入分布、地點統計，也不會成為社群確認的紀錄。",
+    "license": "照片授權",
+    "licenseHint": "他人可以如何使用這張照片。CC 授權須標示作者姓名。"
+  },
+  "precision": {
+    "EXACT": {
+      "label": "精確位置",
+      "hint": "在地圖上顯示準確的拍攝點"
+    },
+    "APPROX": {
+      "label": "模糊位置（約 10 公里）",
+      "hint": "只顯示大致區域，保護動物不被打擾"
+    },
+    "HIDDEN": {
+      "label": "不公開位置",
+      "hint": "不出現在探索地圖上，只顯示地點名稱"
+    }
+  },
+  "upload": {
+    "addMore": "新增照片",
+    "dropzone": "拖曳照片到這裡，或點擊選擇",
+    "rules": "JPG / PNG / WEBP / HEIC，單張 10MB 以內，最多 {max} 張",
+    "privacy": "上傳前會自動縮圖並移除 GPS 等相片資訊，保護拍攝地點",
+    "uploading": "上傳中…",
+    "cover": "封面",
+    "moveLeft": "往前移",
+    "moveRight": "往後移",
+    "unsupported": "僅支援 JPG、PNG、WEBP、HEIC 圖片",
+    "tooBig": "有 {n} 張圖片超過 10MB，已略過",
+    "tooMany": "最多只能上傳 {max} 張",
+    "failed": "圖片上傳失敗",
+    "imageTooBig": "圖片需小於 10MB",
+    "editorUploading": "圖片上傳中…"
+  },
+  "map": {
+    "searchPlaceholder": "搜尋地點，例如：墾丁、知床半島…",
+    "searching": "搜尋中…",
+    "hint": "點擊地圖放置標記，可拖曳微調位置。",
+    "locationName": "地點名稱",
+    "locationNamePlaceholder": "選擇地點後自動帶入，也可自行修改",
+    "noName": "這個位置查不到地名，請手動輸入地點名稱。"
+  },
+  "community": {
+    "eyebrow": "Community",
+    "title": "社群",
+    "desc": "拍攝技術、物種鑑定與野外見聞的討論區。",
+    "newPoll": "發起投票",
+    "newPost": "發表貼文",
+    "tabs": {
+      "posts": "討論",
+      "polls": "投票"
+    },
+    "searchPlaceholder": "搜尋貼文…",
+    "loadFailed": "貼文載入失敗",
+    "noPosts": "沒有找到貼文",
+    "noPostsFiltered": "請調整篩選條件。",
+    "noPostsHint": "目前沒有貼文。",
+    "popularTags": "熱門標籤",
+    "rules": "社群守則",
+    "rule1": "尊重彼此，友善討論",
+    "rule2": "分享時避免透露瀕危物種的精確位置",
+    "rule3": "不鼓勵餵食、誘拍或干擾野生動物",
+    "pollFilters": {
+      "active": "進行中",
+      "popular": "熱門",
+      "ended": "已結束",
+      "voted": "我參與的",
+      "mine": "我發起的"
+    },
+    "pollsLoadFailed": "投票載入失敗",
+    "noPolls": "這裡還沒有投票",
+    "noPollsHint": "目前沒有投票。"
+  },
+  "post": {
+    "back": "討論區",
+    "notFound": "找不到這篇貼文",
+    "notFoundHint": "它可能已經被作者刪除。",
+    "deleteTitle": "刪除這篇貼文？",
+    "deleteMessage": "貼文與所有留言都會被刪除，且無法復原。",
+    "deleted": "貼文已刪除"
+  },
+  "postForm": {
+    "titleNew": "發表貼文",
+    "titleEdit": "編輯貼文",
+    "noPermission": "你沒有編輯這篇貼文的權限",
+    "edit": "編輯",
+    "preview": "預覽",
+    "titleLabel": "標題",
+    "titlePlaceholder": "討論標題",
+    "content": "內文",
+    "contentPlaceholder": "內文（可插入圖片）",
+    "tags": "標籤（選填）",
+    "untitled": "（未填寫標題）",
+    "noContent": "（尚無內文）",
+    "published": "貼文已發佈",
+    "updated": "貼文已更新",
+    "errors": {
+      "titleMin": "標題至少 2 個字",
+      "titleMax": "標題最多 60 字",
+      "content": "內文至少 5 個字"
+    }
+  },
+  "poll": {
+    "all": "所有投票",
+    "notFound": "找不到這個投票",
+    "votedBadge": "已投票",
+    "people": "{n} 人",
+    "endedAt": "已於 {date} 截止",
+    "endsAt": "{left} · {date} 截止",
+    "participants": "{n} 人參與",
+    "options": "選項",
+    "lockHint": "投票後即可查看結果，且無法更改。",
+    "vote": "投票",
+    "voting": "送出中…",
+    "signInToVote": "登入後投票",
+    "votes": "{n} 票",
+    "alreadyVoted": "你已經投過票了",
+    "voted": "已完成投票",
+    "deleteTitle": "刪除這個投票？",
+    "deleteMessage": "所有投票紀錄都會一併刪除。",
+    "deleted": "投票已刪除",
+    "remove": "刪除投票"
+  },
+  "pollForm": {
+    "title": "發起投票",
+    "intro": "投票發起後無法修改，請於送出前確認題目與選項。",
+    "question": "題目",
+    "questionPlaceholder": "例如：下一次野外拍攝最希望記錄到的物種",
+    "description": "補充說明（選填）",
+    "options": "選項（2–8 個）",
+    "option": "選項 {n}",
+    "removeOption": "移除選項",
+    "addOption": "新增選項",
+    "duration": "投票期間",
+    "durations": {
+      "1": "1 天",
+      "3": "3 天",
+      "7": "1 週",
+      "14": "2 週",
+      "30": "1 個月"
+    },
+    "endsOn": "將於 {date} 截止",
+    "creating": "建立中…",
+    "created": "投票已發起",
+    "errors": {
+      "titleMin": "題目至少 4 個字",
+      "titleMax": "題目最多 80 字",
+      "descMax": "說明最多 500 字",
+      "emptyOption": "選項不可為空",
+      "duplicate": "選項不可重複"
+    }
+  },
+  "comments": {
+    "title": "留言",
+    "placeholder": "撰寫留言",
+    "send": "送出留言",
+    "sending": "送出中…",
+    "signInPrompt": "<a>登入</a>後即可參與討論。",
+    "signIn": "登入",
+    "signInSuffix": "後即可參與討論。",
+    "empty": "目前沒有留言。",
+    "loadMore": "載入更多留言",
+    "deleteTitle": "刪除這則留言？",
+    "deleteMessage": "刪除後無法復原。",
+    "deleted": "留言已刪除",
+    "delete": "刪除留言"
+  },
+  "like": {
+    "like": "按讚",
+    "unlike": "取消按讚",
+    "signIn": "登入後即可按讚"
+  },
+  "bookmark": {
+    "add": "收藏",
+    "remove": "取消收藏",
+    "added": "已加入收藏",
+    "removed": "已取消收藏",
+    "signIn": "登入後即可收藏"
+  },
+  "follow": {
+    "follow": "追蹤",
+    "following": "追蹤中",
+    "unfollow": "取消追蹤",
+    "followers": "追蹤者",
+    "followingCount": "正在追蹤",
+    "signIn": "登入後即可追蹤"
+  },
+  "report": {
+    "action": "檢舉",
+    "title": "檢舉內容",
+    "desc": "請選擇原因。我們會在 24 小時內審核，檢舉者身分不會公開。",
+    "reasons": {
+      "SPAM": "垃圾訊息或廣告",
+      "HARASSMENT": "騷擾或霸凌",
+      "INAPPROPRIATE": "不當或令人不適的內容",
+      "WILDLIFE_HARM": "傷害、餵食或干擾野生動物",
+      "SENSITIVE_LOCATION": "洩漏敏感物種位置",
+      "COPYRIGHT": "侵害著作權",
+      "OTHER": "其他"
+    },
+    "note": "補充說明（選填）",
+    "submit": "送出檢舉",
+    "submitted": "已收到檢舉，我們會盡快審核",
+    "signIn": "登入後即可檢舉"
+  },
+  "block": {
+    "block": "封鎖此使用者",
+    "unblock": "解除封鎖",
+    "confirmTitle": "封鎖 {name}？",
+    "confirmMessage": "封鎖後，你們將看不到彼此的內容，對方也無法留言或追蹤你。可以隨時在帳號設定解除。",
+    "blocked": "已封鎖 {name}",
+    "unblocked": "已解除封鎖"
+  },
+  "feed": {
+    "title": "追蹤動態",
+    "desc": "你追蹤的觀察者最新分享的紀錄。",
+    "empty": "還沒有動態",
+    "emptyHint": "追蹤其他攝影者後，他們的新觀察紀錄會顯示於此。",
+    "discover": "探索照片牆"
+  },
+  "notifications": {
+    "title": "通知",
+    "unread": "通知（{n} 則未讀）",
+    "markAll": "全部標為已讀",
+    "empty": "目前沒有通知。",
+    "unreadDot": "未讀",
+    "LIKE": "<b>{actor}</b> 喜歡你的{noun}",
+    "COMMENT": "<b>{actor}</b> 回應了你的{noun}",
+    "FOLLOW": "<b>{actor}</b> 開始追蹤你",
+    "IDENTIFICATION": "<b>{actor}</b> 鑑定了你的{noun}",
+    "nouns": {
+      "photo": "觀察",
+      "community": "貼文",
+      "article": "文章",
+      "default": "內容",
+      "trip": "活動"
+    },
+    "ANSWER_ACCEPTED": "<b>{actor}</b> 將你的回覆選為最佳解答",
+    "CRITIQUE": "<b>{actor}</b> 講評了你的作品",
+    "TRIP_JOINED": "<b>{actor}</b> 報名了你的外拍活動",
+    "TRIP_CONFIRMED": "你已由候補轉為正式參加者"
+  },
+  "auth": {
+    "loginTitle": "登入",
+    "loginDesc": "登入以上傳觀察、參與討論與鑑定。",
+    "loginCaption": "北海道 知床半島 · 赤狐",
+    "email": "信箱",
+    "password": "密碼",
+    "showPassword": "顯示密碼",
+    "hidePassword": "隱藏密碼",
+    "forgot": "忘記密碼？",
+    "signIn": "登入",
+    "signingIn": "登入中…",
+    "noAccount": "還沒有帳號？",
+    "signUpFree": "免費註冊",
+    "missing": "請輸入信箱與密碼",
+    "failed": "登入失敗，請稍後再試",
+    "welcomeBack": "已登入：{name}",
+    "registerTitle": "建立帳號",
+    "registerDesc": "建立帳號以保存觀察紀錄與個人物種名錄。",
+    "registerCaption": "台北 關渡自然公園 · 翠鳥",
+    "steps": {
+      "account": "帳號",
+      "password": "密碼",
+      "profile": "個人化"
+    },
+    "stepsLabel": "註冊步驟",
+    "displayName": "顯示名稱",
+    "displayNamePlaceholder": "公開顯示的名稱",
+    "confirmPassword": "確認密碼",
+    "pw": {
+      "length": "至少 8 個字元",
+      "letter": "包含英文字母",
+      "digit": "包含數字"
+    },
+    "avatar": "選擇頭像顏色",
+    "avatarN": "顏色 {n}",
+    "interests": "你感興趣的主題（選填）",
+    "agree": "我已閱讀並同意<a href=\"{terms}\" target=\"_blank\">服務條款</a>與<a href=\"{privacy}\" target=\"_blank\">隱私權政策</a>",
+    "mustAgree": "請先同意服務條款與隱私權政策",
+    "prev": "上一步",
+    "next": "下一步",
+    "finish": "完成註冊",
+    "haveAccount": "已經有帳號了？",
+    "welcome": "帳號已建立：{name}",
+    "verifySent": "我們已寄出驗證信到 {email}",
+    "errors": {
+      "email": "請輸入有效的信箱",
+      "emailTaken": "此信箱已被註冊",
+      "username": "名稱需為 2–20 個字",
+      "weak": "密碼強度不足",
+      "mismatch": "兩次輸入的密碼不一致"
+    },
+    "verify": {
+      "title": "驗證信箱",
+      "verifying": "正在驗證…",
+      "success": "信箱已驗證",
+      "successHint": "你現在可以使用 WildLens 的所有功能。",
+      "failed": "驗證連結無效或已過期",
+      "failedHint": "請登入後重新寄送驗證信。",
+      "banner": "請到 {email} 收信完成驗證，才能發佈內容。",
+      "resend": "重新寄送",
+      "resent": "已重新寄出驗證信"
+    },
+    "forgotTitle": "忘記密碼",
+    "forgotDesc": "輸入註冊時的信箱，我們會寄送重設密碼的連結給你。",
+    "sendLink": "寄送重設連結",
+    "linkSent": "如果這個信箱有註冊，你會在幾分鐘內收到重設連結。",
+    "resetTitle": "設定新密碼",
+    "newPassword": "新密碼",
+    "resetSubmit": "更新密碼",
+    "resetDone": "密碼已更新，請重新登入。",
+    "resetInvalid": "重設連結無效或已過期",
+    "backToLogin": "回到登入",
+    "orEmail": "或使用電子信箱"
+  },
+  "profile": {
+    "notFound": "找不到這位使用者",
+    "noBio": "尚未填寫自我介紹。",
+    "joined": "{date} 加入",
+    "likesReceived": "獲得的讚",
+    "editProfile": "編輯個人資料",
+    "tabs": {
+      "photos": "作品",
+      "species": "物種名錄",
+      "posts": "討論",
+      "polls": "投票",
+      "style": "拍攝統計",
+      "outings": "野外日誌",
+      "identifications": "鑑定貢獻",
+      "articles": "文章"
+    },
+    "emptyMine": "尚未發佈內容",
+    "empty": "還沒有內容",
+    "lifeEmptyMine": "物種名錄尚無紀錄",
+    "lifeEmpty": "尚無物種紀錄",
+    "lifeEmptyHint": "分享觀察時標記物種，就會收錄到這裡。",
+    "lifeCount": "已記錄 <b>{n}</b> 個物種",
+    "firstRecorded": "首次 {date} · {n} 張",
+    "specialties": "專長類群",
+    "places": "常去的地點",
+    "trips": "參加的外拍",
+    "newOuting": "寫一篇野外日誌",
+    "life": {
+      "yearCount": "{year} 年記錄了 <b>{n}</b> 個物種",
+      "years": "年度",
+      "allYears": "全部",
+      "groups": "各類群物種數",
+      "groupsShort": "類群"
+    },
+    "ids": {
+      "total": "鑑定次數",
+      "agreeing": "與目前紀錄一致",
+      "hint": "「一致」指這次鑑定的物種與該筆觀察目前的物種相同。",
+      "recent": "最近的鑑定",
+      "matches": "一致",
+      "differs": "不同",
+      "empty": "還沒有鑑定紀錄",
+      "emptyHint": "在鑑定模式幫其他人的觀察確認物種，紀錄會出現在這裡。",
+      "start": "前往鑑定模式"
+    },
+    "system": {
+      "body": "這個帳號收錄從 iNaturalist 匯入的觀察紀錄，不是一般會員。照片與紀錄屬於 iNaturalist 上的原觀察者。",
+      "license": "只匯入 CC0 與 CC BY 授權的紀錄；每筆觀察頁都標示原作者、授權與原始紀錄連結。",
+      "grade": "物種沿用 iNaturalist 的研究等級。對鑑定有不同意見，請在原始紀錄上提出。",
+      "location": "敏感物種的位置沿用 iNaturalist 的模糊處理，本站不會還原或推算。"
+    }
+  },
+  "bookmarks": {
+    "title": "我的收藏",
+    "desc": "收藏的觀察、貼文與文章。",
+    "tabs": {
+      "photo": "觀察",
+      "community": "貼文",
+      "article": "文章"
+    },
+    "empty": "還沒有收藏",
+    "emptyHint": "在觀察、貼文或文章頁按下收藏，就會出現在這裡。"
+  },
+  "settings": {
+    "eyebrow": "Settings",
+    "title": "帳號設定",
+    "profile": "個人資料",
+    "avatar": "頭像",
+    "username": "顯示名稱",
+    "email": "信箱",
+    "verified": "已驗證",
+    "unverified": "未驗證",
+    "bio": "自我介紹",
+    "bioPlaceholder": "拍攝領域、常駐地區或使用器材",
+    "interests": "感興趣的主題",
+    "language": "介面與通知語言",
+    "saved": "個人資料已更新",
+    "password": "變更密碼",
+    "currentPassword": "目前密碼",
+    "newPassword": "新密碼",
+    "confirmPassword": "確認新密碼",
+    "passwordRule": "至少 8 個字元，需包含英文字母與數字。",
+    "updatePassword": "更新密碼",
+    "updatingPassword": "更新中…",
+    "passwordUpdated": "密碼已更新",
+    "blocked": "已封鎖的使用者",
+    "noBlocked": "你沒有封鎖任何人。",
+    "data": "你的資料",
+    "export": "下載我的資料",
+    "exportHint": "以 JSON 格式下載你的個人資料與所有內容。",
+    "exporting": "準備中…",
+    "dangerZone": "刪除帳號",
+    "deleteHint": "刪除後，你的觀察、貼文、留言、投票與上傳的圖片都會永久刪除，無法復原。",
+    "deleteAccount": "永久刪除我的帳號",
+    "deleteConfirmTitle": "確定要刪除帳號嗎？",
+    "deletePassword": "請輸入密碼以確認",
+    "deleted": "帳號已刪除",
+    "errors": {
+      "username": "名稱需為 2–20 個字",
+      "bio": "自我介紹最多 300 字",
+      "current": "請輸入目前密碼",
+      "weak": "新密碼需至少 8 個字元，並包含英文字母與數字",
+      "mismatch": "兩次輸入的新密碼不一致"
+    },
+    "welcomeTitle": "帳號已建立",
+    "welcomeBody": "請確認顯示名稱並選擇關注主題，系統將依此推薦內容。",
+    "setPassword": "設定密碼",
+    "setPasswordHint": "你目前用 Google 登入。設定密碼後，也可以用信箱與密碼登入。",
+    "passwordSet": "已設定密碼",
+    "deleteEmail": "請輸入你的信箱（{email}）以確認",
+    "google": {
+      "title": "登入方式",
+      "linkedAs": "已連結，可用 Google 帳號登入",
+      "notLinked": "尚未連結。連結後可用 Google 一鍵登入。",
+      "linked": "已連結 Google 帳號",
+      "unlink": "解除連結",
+      "unlinkTitle": "解除 Google 連結？",
+      "unlinkMessage": "之後需以信箱與密碼登入。",
+      "unlinked": "已解除 Google 連結",
+      "needPassword": "請先設定密碼，才能解除 Google 連結。"
+    },
+    "avatarPhoto": {
+      "upload": "上傳照片",
+      "replace": "更換照片",
+      "remove": "移除照片",
+      "uploading": "上傳中…",
+      "orTone": "或使用字母頭像，選一個底色：",
+      "type": "請選擇圖片檔",
+      "size": "照片不可超過 {mb} MB"
+    },
+    "homeArea": "常駐地區",
+    "homeAreaNone": "不指定",
+    "homeAreaHint": "顯示在個人頁，之後也用來推薦當地的物種與外拍。",
+    "specialties": "專長類群"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "關於 WildLens",
+    "intro": "WildLens 是為野生動物攝影者建立的觀察紀錄平台。每件作品以物種、時間與地點建立紀錄，彙整為物種圖鑑與分布資料；平台並提供光線規劃、場勘與社群鑑定，且預設保護敏感物種的位置。",
+    "featuresTitle": "平台功能",
+    "features": {
+      "record": {
+        "title": "記錄觀察",
+        "text": "上傳時自動讀取 EXIF 的拍攝時間、地點與相機設定，標記物種後建立觀察紀錄。"
+      },
+      "guide": {
+        "title": "物種圖鑑與分布",
+        "text": "彙整社群紀錄中各物種的保育等級、出現季節與分布地圖。"
+      },
+      "community": {
+        "title": "社群鑑定與講評",
+        "text": "觀察者共同確認物種以提升紀錄可信度；作品可徵求構圖、光線、對焦與時機的講評。"
+      },
+      "light": {
+        "title": "光線規劃與場勘",
+        "text": "任一地點的日出日落、黃金與藍調時刻、月相，以及周邊物種的出現月份與時段。"
+      },
+      "challenges": {
+        "title": "主題挑戰",
+        "text": "定期公布攝影主題，投稿截止後由社群投票選出前三名。"
+      },
+      "trips": {
+        "title": "外拍活動",
+        "text": "由成員發起的野外拍攝活動，附集合地點、目標物種與當日光線資訊。"
+      }
+    },
+    "ethicsEyebrow": "Field Ethics",
+    "ethicsTitle": "野外拍攝守則",
+    "ethicsIntro": "作品永遠不該以動物的福祉為代價。在 WildLens 分享內容時，請遵守以下原則。",
+    "rules": {
+      "distance": {
+        "title": "保持距離",
+        "text": "使用長焦鏡頭並保持距離。動物若停止進食、出現警戒或離開，即表示距離過近。"
+      },
+      "noBait": {
+        "title": "不餵食、不誘拍",
+        "text": "餵食、誘餌與播放叫聲會改變動物行為，也可能使其陷入危險。"
+      },
+      "sensitive": {
+        "title": "保護敏感地點",
+        "text": "分享瀕危物種、繁殖地或巢位時，請使用模糊位置，避免吸引人潮。"
+      },
+      "trace": {
+        "title": "無痕山林",
+        "text": "遵循無痕山林（Leave No Trace）原則：帶走所有垃圾、行走於既有步道，降低對棲地的影響。"
+      }
+    },
+    "privacyTitle": "位置隱私",
+    "privacyText": "上傳前會在你的裝置上移除相片中的 GPS 資訊；你可以選擇精確、模糊或不公開位置；敏感物種一律只顯示約 10 公里範圍。",
+    "qualityTitle": "資料品質分級",
+    "qualityIntro": "每筆觀察依拍攝資料的完整度與社群鑑定結果分級，社群確認的紀錄可作為物種分布的參考資料。"
+  },
+  "legal": {
+    "updated": "最後更新：{date}",
+    "draftNotice": "本文件為上線前草稿，正式發布前請由法律顧問審閱。"
+  },
+  "notFound": {
+    "title": "找不到頁面",
+    "text": "此頁面不存在或已移除。",
+    "home": "回到首頁",
+    "explore": "探索地圖",
+    "error": "發生錯誤",
+    "errorText": "請稍後再試，或回到首頁。"
+  },
+  "errors": {
+    "generic": "發生錯誤，請稍後再試",
+    "checkForm": "請檢查表單中標示的欄位",
+    "network": "無法連線到伺服器"
+  },
+  "leave": {
+    "title": "放棄未儲存的變更？",
+    "message": "離開後，你在這個頁面輸入的內容將不會保留。"
+  },
+  "exif": {
+    "iso": "感光度",
+    "focal": "焦距",
+    "aperture": "光圈",
+    "shutter": "快門"
+  },
+  "forum": {
+    "title": "討論區",
+    "desc": "拍攝技術、器材、物種鑑定與野外見聞的交流。",
+    "newTopic": "發起討論",
+    "boards": "看板",
+    "allBoards": "所有看板",
+    "topics": "{n} 則討論",
+    "latestIn": "最近 {time}",
+    "sort": {
+      "activity": "最新活動",
+      "latest": "最新發佈",
+      "popular": "熱門"
+    },
+    "filters": {
+      "all": "全部狀態",
+      "unanswered": "尚無回覆",
+      "unsolved": "待解決",
+      "solved": "已解決"
+    },
+    "type": {
+      "DISCUSSION": "討論",
+      "QUESTION": "提問"
+    },
+    "typeHint": {
+      "DISCUSSION": "分享經驗、心得或想法",
+      "QUESTION": "尋求協助，可選出最佳解答"
+    },
+    "pinned": "置頂",
+    "locked": "已鎖定",
+    "solved": "已解決",
+    "question": "提問",
+    "replies": "回覆",
+    "views": "瀏覽",
+    "activity": "活動",
+    "topic": "主題",
+    "noTopics": "這裡還沒有討論",
+    "noTopicsHint": "目前沒有討論。",
+    "noMatch": "找不到符合的討論",
+    "loadFailed": "討論載入失敗",
+    "searchPlaceholder": "搜尋討論標題與內容…",
+    "sidebar": {
+      "contributors": "本週活躍成員",
+      "contributorScore": "{n} 分",
+      "polls": "進行中的投票",
+      "allPolls": "所有投票",
+      "guidelines": "社群守則",
+      "tags": "熱門標籤",
+      "rulesSummary": "尊重彼此、保護敏感物種位置、不誘拍不干擾。",
+      "trips": "近期外拍"
+    },
+    "thread": {
+      "back": "返回 {board}",
+      "op": "發文者",
+      "reply": "回覆",
+      "replyTo": "回覆 {name}",
+      "replyPlaceholder": "寫下你的回覆…（Ctrl/⌘ + Enter 送出）",
+      "send": "送出回覆",
+      "edit": "編輯",
+      "save": "儲存",
+      "edited": "已編輯",
+      "acceptAnswer": "選為最佳解答",
+      "unaccept": "取消最佳解答",
+      "accepted": "最佳解答",
+      "acceptedBy": "發文者已選出最佳解答",
+      "jumpToAnswer": "查看解答 ↓",
+      "sort": {
+        "oldest": "最早",
+        "newest": "最新",
+        "top": "最多讚"
+      },
+      "repliesCount": "{n} 則回覆",
+      "showReplies": "顯示 {n} 則回覆",
+      "hideReplies": "收合回覆",
+      "lockedNotice": "此討論已被鎖定，無法再回覆。",
+      "pin": "置頂",
+      "unpin": "取消置頂",
+      "lock": "鎖定討論",
+      "unlock": "解除鎖定",
+      "moderated": "已更新討論狀態",
+      "participants": "參與者",
+      "started": "發起於 {date}",
+      "lastReply": "最後回覆 {time}",
+      "related": "同看板的其他討論",
+      "acceptedToast": "已選為最佳解答",
+      "signInToReply": "登入後即可回覆",
+      "empty": "目前沒有回覆。"
+    },
+    "form": {
+      "board": "看板",
+      "boardPlaceholder": "選擇要發佈的看板",
+      "type": "類型",
+      "errors": {
+        "board": "請選擇看板"
+      }
+    },
+    "allTopics": "所有討論",
+    "boardNotFound": "找不到這個看板",
+    "statusFilter": "狀態篩選",
+    "taggedWith": "標籤：#{tag}",
+    "unsolvedQuestion": "待解決",
+    "languageFilter": "語言",
+    "languages": {
+      "all": "所有語言"
+    }
+  },
+  "languages": {
+    "zh-TW": "中文",
+    "en": "英文"
+  },
+  "translate": {
+    "translate": "翻譯成中文",
+    "showOriginal": "顯示原文",
+    "loading": "翻譯中…",
+    "machine": "機器翻譯"
+  },
+  "charts": {
+    "hoursAria": "各時段觀察數，高峰在 {h} 點"
+  },
+  "challenge": {
+    "title": "主題挑戰",
+    "desc": "每期設定一個攝影主題，投稿截止後由社群投票選出前三名。",
+    "loadFailed": "挑戰載入失敗",
+    "notFound": "找不到這個挑戰",
+    "how": {
+      "enter": {
+        "title": "投稿",
+        "text": "每人可從自己的觀察紀錄中投稿最多 3 件。"
+      },
+      "vote": {
+        "title": "盲投",
+        "text": "投票期間不公開票數；每人 3 票，不可投給自己的作品。"
+      },
+      "results": {
+        "title": "揭曉",
+        "text": "投票截止後公布前三名，結果保留於挑戰頁面。"
+      }
+    },
+    "groups": {
+      "active": "進行中",
+      "upcoming": "即將開始",
+      "past": "歷屆挑戰"
+    },
+    "phase": {
+      "upcoming": "即將開始",
+      "open": "投稿中",
+      "voting": "投票中",
+      "ended": "已揭曉"
+    },
+    "deadline": {
+      "upcoming": "{left}後開始",
+      "open": "距投稿截止 {left}",
+      "voting": "距投票截止 {left}",
+      "ended": ""
+    },
+    "timeline": {
+      "start": "開始",
+      "submitEnd": "投稿截止",
+      "voteEnd": "揭曉"
+    },
+    "cta": {
+      "enter": "投稿參加",
+      "vote": "前往投票"
+    },
+    "entries": "{n} 件作品",
+    "participants": "{n} 位參加者",
+    "entriesLabel": "作品",
+    "participantsLabel": "參加者",
+    "groupOnly": "本期限定類群：{group}",
+    "entryLimitReached": "已達投稿上限",
+    "myEntries": "你已投稿 {n}/{max} 件",
+    "votesLeft": "你還有 {n}/{max} 票",
+    "signInToEnter": "登入後即可投稿",
+    "signInToVote": "登入後即可投票",
+    "results": "得獎作品",
+    "place": {
+      "1": "第一名",
+      "2": "第二名",
+      "3": "第三名"
+    },
+    "voteCount": "{n} 票",
+    "allEntries": "所有作品",
+    "sort": {
+      "top": "票數",
+      "recent": "最新"
+    },
+    "blindVoting": "投票期間採盲投，票數會在揭曉時公開。",
+    "notStarted": "挑戰尚未開始",
+    "noEntries": "目前沒有投稿作品。",
+    "vote": "投票",
+    "voted": "已投票",
+    "mine": "我的作品",
+    "withdraw": "撤回",
+    "withdrawTitle": "撤回這件投稿？",
+    "rules": "參加規則",
+    "ethics": "所有投稿都必須遵守《社群守則與拍攝倫理》：動物的福祉永遠優先於照片。",
+    "pickTitle": "選擇要投稿的作品",
+    "pickHint": "還可以投稿 {n} 件",
+    "noPhotos": "尚無可投稿的觀察紀錄",
+    "alreadyIn": "已投稿",
+    "entered": "已完成投稿",
+    "viewPhoto": "查看作品"
+  },
+  "trip": {
+    "eyebrow": "Field Trips",
+    "title": "外拍活動",
+    "desc": "社群成員發起的野外拍攝活動，附集合地點、目標物種與當日光線資訊。",
+    "new": "發起外拍",
+    "loadFailed": "活動載入失敗",
+    "notFound": "找不到這個活動",
+    "none": "目前沒有即將舉行的活動。",
+    "tabs": {
+      "upcoming": "即將出發",
+      "mine": "我的活動",
+      "past": "過去活動"
+    },
+    "empty": {
+      "upcoming": "目前沒有即將出發的活動",
+      "mine": "你還沒有參加任何活動",
+      "past": "還沒有過去的活動"
+    },
+    "difficulty": {
+      "EASY": "輕鬆",
+      "MODERATE": "中等",
+      "HARD": "進階"
+    },
+    "status": {
+      "GOING": "已報名",
+      "WAITLIST": "候補中"
+    },
+    "spotsLeft": "剩 {n}/{total} 名額",
+    "full": "已額滿 · 候補 {n}",
+    "wentCount": "{n} 人參加",
+    "cancelled": "已取消",
+    "past": "已結束",
+    "organizedBy": "主辦",
+    "targets": "目標物種",
+    "speciesGuide": "物種圖鑑",
+    "gear": "建議器材",
+    "album": "活動相簿（{n}）",
+    "albumHint": "參加者上傳照片時可選擇加入這個活動的相簿。",
+    "lightHint": "晨昏時段光線柔和，也是多數動物活動較頻繁的時間。",
+    "localTime": "當地時間 {zone}",
+    "directions": "導航",
+    "calendar": "加入行事曆",
+    "goingOf": "{n}/{total} 人參加",
+    "waitlistCount": "候補 {n} 人",
+    "join": "報名參加",
+    "joinWaitlist": "加入候補",
+    "joined": "已完成報名",
+    "waitlisted": "已列入候補，有名額時將通知你",
+    "youreGoing": "你已報名這個活動",
+    "youreWaitlisted": "你在候補名單中",
+    "leave": "取消報名",
+    "leaveTitle": "取消報名？",
+    "leaveMessage": "名額將依序遞補給候補者。",
+    "cancel": "取消活動",
+    "cancelTitle": "取消這個活動？",
+    "cancelMessage": "所有參加者都會看到活動已取消，討論串將被鎖定。",
+    "members": "參加者",
+    "discussion": "活動討論串",
+    "signInToJoin": "登入後即可報名",
+    "form": {
+      "intro": "設定集合地點、時間與目標物種。右側顯示當日光線，可作為安排時段的參考。",
+      "title": "活動名稱",
+      "titlePlaceholder": "例如：關渡清晨水鳥攝影散步",
+      "meetingPoint": "集合地點",
+      "date": "日期",
+      "start": "開始時間",
+      "end": "結束時間",
+      "zoneHint": "時間以集合點當地時間輸入（約 {zone}）。",
+      "description": "活動說明",
+      "descriptionPlaceholder": "路線、行程安排、需要注意的事項……",
+      "targets": "目標物種（選填，最多 10 種）",
+      "capacity": "人數上限",
+      "difficulty": "難度",
+      "gearPlaceholder": "例如：400mm 以上長焦、單腳架、防蚊液",
+      "publish": "發佈活動",
+      "created": "活動已發佈",
+      "lightPreview": "選擇集合地點後，這裡會顯示當天的日出、黃金時刻與藍調時刻。",
+      "ethics": "外拍時請遵守拍攝倫理：保持距離、不誘拍、不播放鳥音、不靠近巢位，敏感物種的位置不在活動中公開。",
+      "errors": {
+        "title": "活動名稱至少 4 個字",
+        "description": "活動說明至少 10 個字",
+        "place": "請選擇集合地點",
+        "date": "請選擇日期",
+        "time": "結束時間必須晚於開始時間",
+        "past": "開始時間必須在未來"
+      },
+      "sections": {
+        "basics": "基本資訊",
+        "basicsHint": "讓大家一眼看懂這場外拍要去拍什麼。",
+        "when": "時間與地點",
+        "whenHint": "時間以集合點當地時間為準。",
+        "details": "參加設定",
+        "detailsHint": "人數、難度與建議器材，幫助參加者做好準備。"
+      },
+      "lightTitle": "當日光線預覽"
+    },
+    "onMap": "地圖檢視",
+    "atPlace": "位於{name}",
+    "outings": "參加者的日誌",
+    "outingsHint": "參加者在這次外拍寫下的野外日誌與觀察。",
+    "countdown": {
+      "today": "今天出發",
+      "tomorrow": "明天出發",
+      "days": "{n} 天後"
+    },
+    "count": "共 {n} 場",
+    "view": {
+      "list": "列表",
+      "map": "地圖"
+    },
+    "pinsCount": "{n} 個集合點",
+    "facts": {
+      "date": "日期",
+      "time": "時間",
+      "difficulty": "難度",
+      "spots": "名額"
+    },
+    "spotsShort": "剩 {n} 位",
+    "fullShort": "已額滿",
+    "about": "活動介紹",
+    "light": "當日光線",
+    "meetingTitle": "集合地點",
+    "signup": "報名",
+    "hosting": "你是這場活動的主辦人",
+    "organizer": "主辦人",
+    "difficultyHint": {
+      "EASY": "平緩路線，適合新手",
+      "MODERATE": "需步行數小時或有爬升",
+      "HARD": "長距離、地形崎嶇或需過夜"
+    }
+  },
+  "critique": {
+    "title": "作品講評",
+    "requested": "作者徵求講評，請就構圖、光線、對焦與時機評分並說明理由。",
+    "notRequested": "作者目前沒有徵求講評。",
+    "request": "徵求講評",
+    "stopRequest": "停止徵求講評",
+    "requestOn": "已開啟徵求講評",
+    "requestOff": "已停止徵求講評",
+    "write": "撰寫講評",
+    "edit": "修改我的講評",
+    "submit": "送出講評",
+    "saved": "講評已送出",
+    "signIn": "登入後即可講評",
+    "placeholder": "請具體說明優點與可改進之處（至少 10 字）",
+    "overall": "{n} 則講評平均",
+    "none": "目前沒有講評。",
+    "count": "{n} 則講評",
+    "aspects": {
+      "composition": "構圖",
+      "light": "光線",
+      "focus": "對焦",
+      "moment": "時機"
+    },
+    "hints": {
+      "composition": "主體位置、背景與留白",
+      "light": "光質、方向與曝光",
+      "focus": "清晰度、景深與焦點位置",
+      "moment": "行為、姿態與故事性"
+    },
+    "awaiting": "尚無講評"
+  },
+  "light": {
+    "title": "光線規劃",
+    "prevDay": "前一天",
+    "nextDay": "後一天",
+    "today": "今天",
+    "now": "現在",
+    "morningBlue": "晨間藍調",
+    "morningGolden": "晨間黃金",
+    "eveningGolden": "黃昏黃金",
+    "eveningBlue": "黃昏藍調",
+    "sunrise": "日出",
+    "sunset": "日落",
+    "dayLength": "日照 {h} 小時",
+    "polar-day": "永晝：太陽整天不會落下。",
+    "polar-night": "永夜：太陽整天不會升起。",
+    "zoneNote": "時間為當地時間（{zone}）。",
+    "moon": {
+      "new": "新月",
+      "waxingCrescent": "眉月",
+      "firstQuarter": "上弦月",
+      "waxingGibbous": "盈凸月",
+      "full": "滿月",
+      "waningGibbous": "虧凸月",
+      "lastQuarter": "下弦月",
+      "waningCrescent": "殘月"
+    },
+    "phase": {
+      "golden": "黃金時刻",
+      "blue": "藍調時刻",
+      "day": "白天",
+      "night": "夜間"
+    },
+    "localTime": "當地 {time}",
+    "altitude": "太陽高度",
+    "direction": "太陽方位",
+    "dayTime": "日間",
+    "rel": {
+      "sunrise": "日出",
+      "sunset": "日落"
+    },
+    "dir": {
+      "N": "北",
+      "NE": "東北",
+      "E": "東",
+      "SE": "東南",
+      "S": "南",
+      "SW": "西南",
+      "W": "西",
+      "NW": "西北"
+    },
+    "relLabel": "與日出日落",
+    "relative": "{event}{dir} {m} 分鐘",
+    "dirBefore": "前",
+    "dirAfter": "後"
+  },
+  "style": {
+    "summary": "概覽",
+    "observations": "觀察",
+    "species": "物種",
+    "medianFocal": "中位焦段",
+    "peakHour": "最常拍攝時段",
+    "since": "第一筆觀察：{date}",
+    "focal": "焦段分布",
+    "buckets": {
+      "wide": "廣角至標準（<100mm）",
+      "mid": "中望遠（100–299mm）",
+      "tele": "望遠（300–499mm）",
+      "super": "超望遠（500–799mm）",
+      "extreme": "極望遠（800mm 以上）"
+    },
+    "gear": "常用器材",
+    "hours": "拍攝時段",
+    "months": "拍攝月份",
+    "empty": "還沒有足夠的拍攝資料"
+  },
+  "identifyMode": {
+    "title": "鑑定模式",
+    "desc": "逐張檢視待鑑定的觀察紀錄並提出物種鑑定。",
+    "keys": "切換",
+    "empty": "目前沒有待鑑定的觀察紀錄",
+    "emptyHint": "所有紀錄皆已取得社群確認。",
+    "openPhoto": "開啟觀察紀錄頁"
+  },
+  "area": {
+    "taiwan": "台灣",
+    "japan": "日本",
+    "east-africa": "東非",
+    "europe": "歐洲",
+    "north-america": "北美",
+    "oceania": "大洋洲",
+    "other": "其他地區"
+  },
+  "license": {
+    "ALL_RIGHTS_RESERVED": "保留所有權利",
+    "CC0": "CC0（公眾領域）",
+    "CC_BY": "CC BY 4.0",
+    "CC_BY_NC": "CC BY-NC 4.0"
+  },
+  "source": {
+    "importAccount": "iNaturalist 匯入",
+    "systemBadge": "系統帳號",
+    "photoBy": "照片：{name}",
+    "viewOriginal": "在 {source} 檢視原始紀錄",
+    "researchGrade": "{source} 研究等級",
+    "identifiedOn": "這筆紀錄的物種已由 {source} 社群鑑定達研究等級，紀錄與照片沿用原作者的授權。若有不同意見，請在原始紀錄提出鑑定。",
+    "suggestOnSource": "在 {source} 提出鑑定",
+    "researchGradeShort": "研究等級"
+  },
+  "place": {
+    "seoSuffix": "地點",
+    "notFound": "找不到這個地點",
+    "notFoundHint": "地點可能已更名，或仍在審核中。",
+    "allPlaces": "所有地點",
+    "loadFailed": "地點資料載入失敗",
+    "breadcrumb": "地點位置",
+    "proposed": "審核中",
+    "stats": {
+      "observations": "筆觀察",
+      "species": "個物種",
+      "last": "最近一筆紀錄"
+    },
+    "chart": {
+      "title": "各月份的物種",
+      "desc": "每格為該月份此地紀錄中，該物種所占的比例；比例越高，長條越高。",
+      "tooFew": "此地的觀察紀錄少於 {n} 筆，暫不顯示月份統計。",
+      "species": "物種",
+      "records": "筆數",
+      "legend": "該月紀錄占比",
+      "noData": "該月無紀錄",
+      "less": "只顯示前段",
+      "all": "顯示全部 {n} 種"
+    },
+    "window": {
+      "title": "拍攝窗口",
+      "desc": "此地紀錄的拍攝時段（當地時間），與所選日期的光線對照。落在黃金時刻與藍調時刻的時段以顏色標示。",
+      "speciesLabel": "物種",
+      "allSpecies": "全部物種",
+      "chartLabel": "各時段的紀錄筆數",
+      "share": "占紀錄 {n}%",
+      "summary": "共 {n} 筆有拍攝時間的紀錄，其中 {good}% 落在黃金時刻或藍調時刻。",
+      "note": "紀錄時段依當地時間（{zone}）統計，涵蓋所有年份；光線依所選日期計算。"
+    },
+    "sun": {
+      "title": "光線方向",
+      "desc": "所選日期的日出與日落方位。順光拍攝時背對光源站位，逆光剪影則面向光源。",
+      "rise": "日出",
+      "set": "日落",
+      "date": "日期",
+      "hint": "拖曳滑桿可查看一年中不同日期的方位；虛線為地點範圍。"
+    },
+    "recent": "近期觀察",
+    "allObservations": "查看全部 {n} 筆觀察",
+    "trips": "在此舉辦的外拍",
+    "discussions": "相關討論",
+    "replies": "{n} 則回覆",
+    "actions": {
+      "upload": "上傳在此的觀察",
+      "trip": "在此規劃外拍"
+    },
+    "about": "地點簡介",
+    "access": "交通與開放",
+    "guidelines": "拍攝注意事項",
+    "accessNote": "交通、開放時間與入園規定以管理單位公告為準。",
+    "data": "資料來源",
+    "dataSummary": "本頁統計 {n} 筆觀察，最早一筆為 {since}。",
+    "dataSource": "{n} 筆來自 {source}（{people} 位觀察者）。",
+    "dataMembers": "{n} 筆來自 WildLens 成員。",
+    "privacy": "敏感物種、模糊或不公開位置，以及圈養個體的紀錄不列入本頁。",
+    "photographers": "常來的攝影者",
+    "nRecords": "{n} 筆",
+    "focal": "常用焦段",
+    "nearby": "{area}的其他地點",
+    "distance": "{n} 公里",
+    "counts": "{n} 筆觀察 · {s} 個物種",
+    "kind": {
+      "PROTECTED_AREA": "保護區",
+      "WETLAND": "濕地",
+      "FOREST": "森林",
+      "COAST": "海岸",
+      "MOUNTAIN": "山區",
+      "URBAN_PARK": "都市公園",
+      "OTHER": "其他"
+    },
+    "outings": "近期日誌"
+  },
+  "placePicker": {
+    "label": "地點",
+    "attached": "這筆觀察會列在該地點頁",
+    "inside": "這個位置在「{name}」範圍內。",
+    "use": "使用這個地點",
+    "nearby": "附近的地點：",
+    "search": "搜尋地點名稱",
+    "hint": "選擇已建立的地點，觀察會列入該地點的統計；找不到時保留上方的地名即可。"
+  },
+  "outing": {
+    "eyebrow": "野外日誌",
+    "seoSuffix": "野外日誌",
+    "notFound": "找不到這篇日誌",
+    "notFoundHint": "日誌可能已被刪除，或尚未發佈。",
+    "loadFailed": "日誌載入失敗",
+    "draftNotice": "這是尚未發佈的草稿，只有你看得到。",
+    "stats": {
+      "observations": "筆觀察",
+      "species": "個物種",
+      "hours": "小時",
+      "km": "公里"
+    },
+    "weatherSource": "天氣資料：Open-Meteo，依拍攝時間與位置取得",
+    "weather": {
+      "cloud": "雲量 {n}%",
+      "wind": "最大風速 {n} km/h",
+      "rain": "降水 {n} mm"
+    },
+    "moreBy": "{name}的作品與日誌",
+    "observations": "觀察",
+    "notes": "筆記",
+    "checklist": "物種清單",
+    "checklistCounts": "{n} 種，其中 {p} 種有照片",
+    "heardOnly": "只聽到",
+    "noSpecies": "尚未記錄物種。",
+    "placeLink": "地點",
+    "counts": "{obs} 筆觀察 · {s} 個物種",
+    "deleteTitle": "刪除這篇日誌？",
+    "deleteMessage": "日誌會被刪除，其中的觀察會保留在你的作品中。",
+    "deleteDraftMessage": "草稿與尚未發佈的照片都會被刪除，無法復原。",
+    "deleted": "日誌已刪除",
+    "speciesCount": "{n} 種",
+    "table": {
+      "species": "物種",
+      "count": "數量",
+      "note": "備註"
+    },
+    "viewPhoto": "查看這個物種的照片"
+  },
+  "outingNew": {
+    "eyebrow": "野外日誌",
+    "title": "上傳野外日誌",
+    "intro": "一次選取整次外出的照片，系統會分好外出與觀察，地點與公開程度每次外出只需設定一次。",
+    "drafts": "未完成的草稿",
+    "draftObs": "{n} 筆觀察",
+    "resume": "繼續編輯",
+    "drop": "拖入照片，或點此選取",
+    "dropMore": "加入更多照片",
+    "dropHint": "請使用相機原始檔匯出的 JPEG，以保留拍攝時間、GPS 與器材資訊。照片上傳後會先存成草稿，可分次完成。",
+    "reading": "正在讀取照片資訊…",
+    "summary": "分成 {outings} 次外出、{obs} 筆觀察，共 {photos} 張照片",
+    "uploaded": "已上傳 {done} / {total}",
+    "retry": "重新上傳失敗的 {n} 張",
+    "saving": "正在儲存草稿…",
+    "saved": "草稿已儲存",
+    "saveFailed": "草稿儲存失敗，稍後會再試",
+    "notSavedYet": "補上標題與位置、照片上傳完成後會自動存成草稿",
+    "removeOuting": "移除這次外出",
+    "removeTitle": "移除這次外出？",
+    "removeMessage": "這次外出的照片與草稿都會被刪除。",
+    "publish": "發佈 {n} 篇日誌",
+    "published": "已發佈 {n} 篇日誌",
+    "rules": "分組規則：拍攝時間間隔超過 4 小時或相距超過 5 公里即分成不同外出；60 秒內、50 公尺內的連拍併成一筆觀察，可再手動合併或拆開。"
+  },
+  "outingEdit": {
+    "eyebrow": "野外日誌",
+    "title": "編輯日誌",
+    "draftEyebrow": "草稿",
+    "draftTitle": "繼續整理日誌",
+    "publishedHint": "這裡可以修改日誌的標題、時間、位置、物種清單與筆記；個別觀察請到觀察頁編輯。",
+    "noPermission": "你沒有權限編輯這篇日誌",
+    "loadFailed": "日誌載入失敗",
+    "publish": "發佈日誌",
+    "saved": "日誌已更新"
+  },
+  "outingEditor": {
+    "untitled": "未命名的外出",
+    "nth": "第 {n} / {total} 次外出",
+    "counts": "{obs} 筆觀察 · {photos} 張照片",
+    "title": "日誌標題",
+    "titlePlaceholder": "日誌標題，例如：關渡清晨的鷸鴴",
+    "observations": "觀察",
+    "observationsHint": "拖曳照片到另一筆觀察即可合併，拖到「新觀察」可拆開；觸控裝置請點選照片後使用上方選單。",
+    "selected": "已選 {n} 張",
+    "moveTo": "移到…",
+    "toNew": "新的觀察",
+    "toObservation": "第 {n} 筆：{name}",
+    "toTray": "待分配",
+    "dragObservation": "拖曳整筆觀察到另一筆即可合併",
+    "nPhotos": "{n} 張",
+    "split": "每張拆成一筆觀察",
+    "removeObservation": "移除這筆觀察（照片移到待分配）",
+    "selectPhoto": "選取照片",
+    "obsTitle": "標題（可留空，預設為物種名稱）",
+    "dropNew": "拖曳照片到這裡建立新的觀察",
+    "tray": "待分配的照片 {n} 張：拖到觀察中使用；發佈時未使用的照片會被捨棄。",
+    "trayEmpty": "待分配：把不需要的照片拖到這裡。",
+    "discard": "捨棄這張照片",
+    "checklist": "其他記錄到的物種",
+    "checklistHint": "看到或聽到但沒有拍到的物種也請記下，日誌的物種清單會比照片更完整。有照片的物種會在發佈時自動加入。",
+    "checklistHintPublished": "日誌的完整物種清單，可補上數量、只聽到的物種與備註。",
+    "photographed": "有照片",
+    "count": "數量",
+    "heardOnly": "只聽到",
+    "note": "備註",
+    "notes": "筆記",
+    "notesPlaceholder": "路線、天候變化、行為觀察、拍攝心得…",
+    "start": "開始（當地時間）",
+    "end": "結束（當地時間）",
+    "zone": "時間以拍攝地點的時區 {zone} 顯示。",
+    "zoneUnknown": "設定位置後，時間會以當地時區顯示。",
+    "location": "位置",
+    "unnamed": "未命名的位置",
+    "noGps": "照片沒有 GPS 資訊，請在地圖上選擇位置。",
+    "sensitiveNote": "敏感物種的觀察一律模糊位置，也不會出現在公開的日誌中。",
+    "issues": {
+      "title": "請填寫日誌標題（至少 2 個字）",
+      "location": "請設定位置與地名",
+      "uploading": "照片仍在上傳或上傳失敗",
+      "observation": "第 {n} 筆觀察需要物種或標題",
+      "tooManyObservations": "一篇日誌最多 {max} 筆觀察，請把多餘的照片移到待分配或移除",
+      "trayFull": "待分配的照片最多 {max} 張，請捨棄不需要的照片",
+      "tooManyPhotos": "第 {n} 筆觀察超過 {max} 張照片，請拆開"
+    },
+    "observationFull": "一筆觀察最多 {max} 張照片",
+    "precisionCascade": "調低公開程度時，這篇日誌中公開程度較高的觀察會一併調低；調高時，個別觀察維持原設定。"
+  },
+  "communityHub": {
+    "eyebrow": "社群",
+    "sections": {
+      "discuss": "討論",
+      "identify": "協助鑑定",
+      "critique": "作品講評",
+      "trips": "外拍",
+      "members": "成員"
+    },
+    "descriptions": {
+      "discuss": "拍攝技巧、器材、保育議題與新手提問，以及投票。",
+      "identify": "還沒確認物種的觀察。看得出來的話，幫忙提出鑑定。",
+      "critique": "作者想聽意見的作品。針對構圖、光線與後製給具體建議。",
+      "trips": "會員發起的外拍活動。",
+      "members": "依常駐地區與專長類群找攝影者。"
+    },
+    "count": {
+      "identify": "{n} 筆待鑑定",
+      "critique": "{n} 件徵求講評"
+    },
+    "empty": {
+      "identify": "目前沒有待鑑定的觀察",
+      "critique": "目前沒有徵求講評的作品"
+    },
+    "askCritique": "上傳作品並徵求講評",
+    "memberSort": {
+      "active": "觀察最多",
+      "species": "物種最多",
+      "new": "最新加入"
+    },
+    "allAreas": "所有地區",
+    "allGroups": "所有類群",
+    "searchMembers": "搜尋名稱…",
+    "membersFailed": "成員載入失敗",
+    "noMembers": "找不到符合的成員",
+    "memberStats": {
+      "photos": "{n} 筆觀察",
+      "species": "{n} 種",
+      "followers": "{n} 位追蹤者"
+    },
+    "polls": "投票"
+  }
+}

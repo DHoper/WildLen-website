@@ -1,0 +1,220 @@
+@import 'tailwindcss';
+
+/*
+ * WildLens design tokens — "field journal":
+ * warm paper, deep forest ink, a single ochre accent.
+ */
+@theme {
+  --font-sans: 'Source Sans 3', 'Noto Sans TC', ui-sans-serif, system-ui, sans-serif;
+  --font-serif: 'Source Serif 4', 'Noto Serif TC', ui-serif, Georgia, serif;
+  --font-display: 'Cormorant Garamond', 'Noto Serif TC', ui-serif, serif;
+
+  --color-paper: #f6f3ec;
+  --color-paper-2: #ede7da;
+  --color-line: #ddd4c2;
+  --color-ink: #1c2420;
+  --color-ink-soft: #4a524c;
+  --color-muted: #7b7f78;
+
+  --color-forest-950: #121a16;
+  --color-forest-900: #1d2b24;
+  --color-forest-800: #263a30;
+  --color-forest-700: #2f4a3c;
+  --color-forest-600: #3d5d4b;
+  --color-forest-500: #4f735e;
+  --color-forest-300: #9db5a3;
+  --color-forest-100: #dfe8e0;
+
+  --color-ochre-700: #8f5516;
+  --color-ochre-600: #a8661b;
+  --color-ochre-500: #c47f2c;
+  --color-ochre-300: #e2b778;
+  --color-ochre-100: #f6e8d2;
+
+  --color-rust-600: #9c3f2b;
+  --color-rust-500: #b5523b;
+  --color-rust-100: #f5dfd8;
+
+  --radius-card: 0.875rem;
+  --shadow-card: 0 1px 2px rgb(28 36 32 / 0.06), 0 8px 24px -12px rgb(28 36 32 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(28 36 32 / 0.06), 0 18px 40px -16px rgb(28 36 32 / 0.3);
+
+  --animate-fade-up: fade-up 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade-in: fade-in 0.4s ease both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  html {
+    @apply bg-paper text-ink antialiased;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply min-h-dvh;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    @apply tracking-tight;
+  }
+  ::selection {
+    @apply bg-ochre-300/60;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ochre-500;
+  }
+  button:not(:disabled),
+  [role='button'] {
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium whitespace-nowrap transition-all duration-200 select-none disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-sm {
+    @apply px-3.5 py-1.5 text-xs;
+  }
+  .btn-primary {
+    @apply bg-forest-800 text-paper hover:bg-forest-700 active:bg-forest-900;
+  }
+  .btn-accent {
+    @apply bg-ochre-500 text-white hover:bg-ochre-600;
+  }
+  .btn-outline {
+    @apply border border-line bg-white/60 text-ink hover:border-forest-500 hover:bg-white;
+  }
+  .btn-ghost {
+    @apply text-ink-soft hover:bg-paper-2 hover:text-ink;
+  }
+  .btn-danger {
+    @apply bg-rust-500 text-white hover:bg-rust-600;
+  }
+
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-ink-soft;
+  }
+  .input {
+    @apply block w-full rounded-xl border border-line bg-white px-4 py-2.5 text-sm text-ink placeholder:text-muted transition focus:border-forest-500 focus:ring-4 focus:ring-forest-100 focus:outline-none;
+  }
+  .input-error {
+    @apply border-rust-500 focus:border-rust-500 focus:ring-rust-100;
+  }
+  .field-error {
+    @apply mt-1.5 text-xs text-rust-500;
+  }
+
+  .card {
+    @apply rounded-[var(--radius-card)] border border-line/70 bg-white shadow-[var(--shadow-card)];
+  }
+
+  .eyebrow {
+    @apply text-xs font-medium tracking-[0.25em] text-ochre-600 uppercase;
+  }
+
+  .tab {
+    @apply rounded-full px-4 py-1.5 text-sm font-medium text-ink-soft transition hover:text-ink;
+  }
+  .tab-active {
+    @apply bg-forest-800 text-paper hover:text-paper;
+  }
+
+  /* Rendered rich text (articles / community posts) */
+  .prose-wild {
+    @apply text-[1.0625rem] leading-[1.9] text-ink;
+  }
+  .prose-wild > * + * {
+    @apply mt-5;
+  }
+  .prose-wild h2 {
+    @apply mt-10 text-2xl font-bold;
+  }
+  .prose-wild h3 {
+    @apply mt-8 text-xl font-bold;
+  }
+  .prose-wild a {
+    @apply text-forest-600 underline decoration-ochre-300 underline-offset-4 hover:decoration-ochre-500;
+  }
+  .prose-wild blockquote {
+    @apply border-l-4 border-ochre-300 pl-5 font-serif text-ink-soft italic;
+  }
+  .prose-wild ul {
+    @apply list-disc pl-6;
+  }
+  .prose-wild ol {
+    @apply list-decimal pl-6;
+  }
+  .prose-wild li + li {
+    @apply mt-1.5;
+  }
+  .prose-wild img {
+    @apply my-8 w-full rounded-xl;
+  }
+  .prose-wild pre {
+    @apply overflow-x-auto rounded-xl bg-forest-950 p-4 text-sm text-paper;
+  }
+}
+
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+/* Quill editor skin */
+.ql-toolbar.ql-snow {
+  @apply rounded-t-xl border-line bg-paper-2/60 font-sans;
+}
+.ql-container.ql-snow {
+  @apply rounded-b-xl border-line bg-white font-sans text-base;
+}
+.ql-editor {
+  @apply min-h-72 leading-relaxed;
+}
+.ql-editor.ql-blank::before {
+  @apply text-muted not-italic;
+}
+.ql-editor img {
+  @apply my-3 max-h-96 rounded-lg;
+}
+
+/* MapLibre popups */
+.maplibregl-popup-content {
+  @apply rounded-xl p-0 shadow-[var(--shadow-lift)];
+}
+.maplibregl-popup-close-button {
+  @apply z-10 m-1 rounded-full bg-black/40 px-1.5 text-white;
+}
+.maplibregl-ctrl-group {
+  @apply rounded-xl!;
+}

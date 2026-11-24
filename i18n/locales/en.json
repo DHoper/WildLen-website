@@ -1,0 +1,1744 @@
+{
+  "meta": {
+    "siteName": "WildLens",
+    "defaultTitle": "WildLens · Wildlife Photography & Field Records",
+    "description": "WildLens is an observation platform for wildlife photographers: every photo organised by species, time and place, with distribution maps, light planning and community identification — and sensitive locations protected by default.",
+    "tagline": "The field journal for wildlife photographers"
+  },
+  "common": {
+    "save": "Save",
+    "saving": "Saving…",
+    "saveChanges": "Save changes",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "close": "Close",
+    "confirm": "Confirm",
+    "leave": "Leave",
+    "publish": "Publish",
+    "loading": "Loading…",
+    "loadMore": "Load more",
+    "retry": "Try again",
+    "search": "Search",
+    "clearSearch": "Clear search",
+    "clearFilters": "Clear filters",
+    "all": "All",
+    "latest": "Latest",
+    "popular": "Popular",
+    "viewAll": "View all",
+    "optional": "Optional",
+    "remove": "Remove",
+    "copyLink": "Copy link",
+    "linkCopied": "Link copied",
+    "copyFailed": "Couldn't copy the link",
+    "more": "More",
+    "pleaseWait": "Please wait…",
+    "official": "Official",
+    "edited": "edited",
+    "remaining": "{n} / {max}",
+    "pagination": "Pagination",
+    "clear": "Clear",
+    "listSep": ", "
+  },
+  "nav": {
+    "main": "Main navigation",
+    "home": "Home",
+    "articles": "Stories",
+    "explore": "Explore",
+    "species": "Field Guide",
+    "gallery": "Gallery",
+    "community": "Community",
+    "feed": "Following",
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mobileMenu": "Mobile menu",
+    "share": "Share",
+    "shareMenu": {
+      "photo": "Add an observation",
+      "photoHint": "Photos, species and location",
+      "post": "Start a discussion",
+      "postHint": "Ask a question or share field experience",
+      "poll": "Create a poll",
+      "pollHint": "Ask the community",
+      "trip": "Start a field trip",
+      "tripHint": "Set a meeting point, time and target species",
+      "outing": "Upload a field journal",
+      "outingHint": "Drop a whole card of photos; they’re split into outings and observations by time and place"
+    },
+    "account": "Account menu",
+    "myPage": "My profile",
+    "bookmarks": "Saved",
+    "settings": "Settings",
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "signedOut": "Signed out",
+    "language": "Language"
+  },
+  "footer": {
+    "intro": "The field journal for wildlife photographers and naturalists.<br>Record. Discover. Protect.",
+    "explore": "Explore",
+    "about": "About",
+    "featured": "Stories",
+    "map": "Explore map",
+    "guide": "Field guide",
+    "gallery": "Gallery",
+    "community": "Discussions",
+    "aboutUs": "About WildLens",
+    "guidelines": "Guidelines & field ethics",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "rights": "© 2024–{year} WildLens. All rights reserved.",
+    "challenges": "Challenges",
+    "trips": "Field trips"
+  },
+  "time": {
+    "left": "{d} left",
+    "ended": "Ended",
+    "justNow": "now",
+    "minutes": "{n}m",
+    "hours": "{n}h",
+    "days": "{n}d"
+  },
+  "home": {
+    "pillars": {
+      "record": {
+        "title": "Record",
+        "line": "EXIF data is read automatically to build each observation by species, time and place."
+      },
+      "explore": {
+        "title": "Explore",
+        "line": "Distribution maps, hotspots and light planning for every outing."
+      },
+      "protect": {
+        "title": "Protect",
+        "line": "Sensitive species locations are blurred automatically, so photos never expose a habitat."
+      }
+    },
+    "inSeason": {
+      "eyebrow": "In Season",
+      "title": "Common in {month}, by region",
+      "desc": "The species recorded most often this month. Seasons are reversed between hemispheres, so each region is counted separately, in local months.",
+      "records": "{n} record this month | {n} records this month"
+    },
+    "stories": {
+      "eyebrow": "Stories",
+      "title": "Latest stories",
+      "all": "All stories"
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "title": "The wild, through our lenses",
+      "desc": "Recent observations from the community, each with a species and location you can view on the map.",
+      "map": "Map",
+      "wall": "Gallery"
+    },
+    "guide": {
+      "eyebrow": "Field Guide",
+      "title": "Community field guide",
+      "desc": "Every identified observation feeds the field guide, building up each species’ seasons and range.",
+      "all": "Full guide"
+    },
+    "community": {
+      "eyebrow": "Community",
+      "title": "Discussions",
+      "all": "All discussions"
+    },
+    "join": {
+      "title": "Join WildLens",
+      "desc": "Keep your observations and species list, and take part in identification, critique and photo challenges.",
+      "cta": "Sign up free"
+    },
+    "hero": {
+      "eyebrow": "THE FIELD JOURNAL FOR WILDLIFE PHOTOGRAPHERS",
+      "title": "Every photo\nis an observation.",
+      "desc": "Organise every photo by species, time and place; read distribution and light on the map; and exchange identifications and field technique with other photographers. Sensitive locations are protected by default.",
+      "ctaJoin": "Create an account",
+      "ctaUpload": "Add an observation",
+      "ctaExplore": "Explore the map"
+    }
+  },
+  "articles": {
+    "eyebrow": "Stories",
+    "title": "Stories",
+    "desc": "Field stories, photography techniques and conservation — curated by the WildLens editors.",
+    "searchPlaceholder": "Search stories…",
+    "loadFailed": "Couldn't load stories",
+    "noMatch": "No matching stories",
+    "noMatchHint": "Try a different keyword or tag.",
+    "empty": "No stories yet",
+    "all": "All stories",
+    "minutes": "{n} min read",
+    "reads": "{n} reads",
+    "liked": "Was this article useful?",
+    "related": "Related stories",
+    "notFound": "Story not found",
+    "notFoundHint": "It may have been removed or not published yet.",
+    "backToList": "Back to stories",
+    "availableIn": "This article is available in English:",
+    "readTranslation": "Read in English",
+    "onlyIn": "This article is currently only available in {lang}."
+  },
+  "explore": {
+    "eyebrow": "Explore",
+    "title": "Explore map",
+    "searchPlaceholder": "Search titles or places…",
+    "filters": "Filter by species & season",
+    "filtered": "Filtered",
+    "inView": "{n} photos in view · {total} total",
+    "emptyArea": "No observations in this area.<br>Pan or zoom the map to see other regions.",
+    "list": "List ({n})",
+    "closeList": "Close list",
+    "loadFailed": "The map failed to load. Please try again later.",
+    "viewPhoto": "View observation →",
+    "fuzzed": "Location approximated (~10 km)",
+    "metaDesc": "Wildlife observations, hotspots and light conditions on the map, for planning time in the field.",
+    "tabs": {
+      "list": "Observations",
+      "scout": "Scout",
+      "trips": "Trips",
+      "places": "Places"
+    },
+    "layers": {
+      "points": "Points",
+      "heat": "Heatmap",
+      "places": "Places"
+    },
+    "lightFilter": "Light at capture",
+    "scout": {
+      "button": "Scout mode",
+      "clickMap": "Click a spot on the map…",
+      "clickMapHint": "Click a location to generate a scouting report for the area",
+      "emptyTitle": "Scouting report",
+      "emptyText": "Choose a location on the map to see nearby observations, species, the months and hours they occur, and the day’s light.",
+      "pick": "Pick a spot on the map",
+      "radius": "Radius",
+      "records": "observations",
+      "species": "species",
+      "photographers": "photographers",
+      "noRecords": "No public observations in this area yet.",
+      "whenHours": "Time of day",
+      "whenHoursHint": "In solar time; the background shows night, blue hour, golden hour and daylight.",
+      "whenMonths": "Time of year",
+      "bestMonth": "Most often recorded in {m}",
+      "speciesHere": "Species nearby",
+      "nRecords": "{n}",
+      "lenses": "Lenses used",
+      "planTrip": "Start a field trip here",
+      "report": "Scouting report",
+      "privacy": "Only observations with exact public locations count. Sensitive species and fuzzed or hidden locations are always excluded, so habitats aren’t exposed.",
+      "insidePlace": "This point is inside “{name}”. Open the place page for the full report"
+    },
+    "tripsHint": "Upcoming field trips, with meeting points marked on the map.",
+    "allTrips": "All field trips",
+    "placesHint": "Curated photography sites, with species by month, shooting windows and access information.",
+    "allAreas": "All"
+  },
+  "species": {
+    "eyebrow": "Field Guide",
+    "title": "Field guide",
+    "desc": "Species covered by community observations, with conservation status, seasonality and range.",
+    "searchPlaceholder": "Common, scientific or Chinese name…",
+    "sortPopular": "Most records",
+    "sortName": "Name",
+    "loadFailed": "Couldn't load the field guide",
+    "noMatch": "No matching species",
+    "noMatchHint": "Try a different keyword or group.",
+    "records": "{n} records",
+    "sensitiveTip": "Sensitive species: locations are always approximated",
+    "notFound": "Species not found",
+    "back": "Field guide",
+    "sensitiveNotice": "This is a <b>sensitive species</b> (IUCN {status}). To avoid disturbing its habitat, every record is shown on the map only as an approximate ~10 km area.",
+    "recordsLabel": "records",
+    "observers": "observers",
+    "distribution": "Distribution →",
+    "distributionHint": "Open in the explore map",
+    "firstSeen": "First recorded {date}",
+    "lastSeen": "Latest {date}",
+    "season": "Seasonality",
+    "peak": "Most often recorded in <b>{months}</b>",
+    "monthlyAria": "Observations per month",
+    "community": "Community records",
+    "iSawIt": "Add an observation of this species",
+    "noRecords": "No observations of this species yet",
+    "noRecordsHint": "Observations tagged with this species will appear here.",
+    "groups": {
+      "BIRD": "Birds",
+      "MAMMAL": "Mammals",
+      "REPTILE": "Reptiles",
+      "AMPHIBIAN": "Amphibians",
+      "FISH": "Fish",
+      "INSECT": "Insects",
+      "OTHER": "Other"
+    },
+    "status": {
+      "LC": "Least Concern",
+      "NT": "Near Threatened",
+      "VU": "Vulnerable",
+      "EN": "Endangered",
+      "CR": "Critically Endangered"
+    },
+    "statusTitle": "IUCN Red List: {label} ({code})",
+    "picker": {
+      "placeholder": "Search species: common, scientific or Chinese name…",
+      "remove": "Remove species",
+      "notFound": "No match for “{q}”. You can leave the species blank for the community to identify.",
+      "sensitive": "Sensitive species"
+    },
+    "areaRecords": "{n} record | {n} records",
+    "areaPeak": "peak {months}",
+    "areaNote": "Counted separately per region, in local months; seasons are reversed between hemispheres.",
+    "lastSeenLabel": "Latest record",
+    "data": "Records span",
+    "taxonomy": {
+      "breadcrumb": "Classification",
+      "title": "Classification",
+      "order": "Order",
+      "family": "Family",
+      "browseFamily": "Browse {family}"
+    },
+    "id": {
+      "title": "Identification",
+      "compareHint": "Side by side with similar-looking species; select one to open its page.",
+      "thisSpecies": "This species"
+    },
+    "guide": {
+      "title": "Shooting guide",
+      "hint": "Computed from community records, captive animals excluded. Items below a minimum number of records are not shown.",
+      "months": "Months recorded",
+      "hours": "Time of day",
+      "hoursHint": "Local solar time, {n} records with a public location",
+      "focal": "Focal lengths used",
+      "focalHint": "{n} records with a focal length",
+      "median": "Median {mm}mm",
+      "places": "Places with most records",
+      "sensitive": "Times and places are not shown for sensitive species."
+    },
+    "related": {
+      "outings": "Field journals with this species",
+      "articles": "Related articles"
+    },
+    "map": {
+      "title": "Distribution",
+      "points": "Dot size shows the number of records; blurred records sit at the centre of their ~10 km cell.",
+      "grid": "Sensitive species are shown only as {deg}° grid cells, never as points.",
+      "explore": "Open in the explore map"
+    },
+    "family": {
+      "label": "Filter by family",
+      "all": "All families",
+      "clear": "Clear"
+    }
+  },
+  "quality": {
+    "CONFIRMED": "Community confirmed",
+    "NEEDS_ID": "Needs ID",
+    "CASUAL": "Casual",
+    "hint": {
+      "CONFIRMED": "At least two observers agree on the species",
+      "NEEDS_ID": "Help confirm the species",
+      "CASUAL": "Missing a date or the location is hidden — not research-grade data"
+    }
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Gallery",
+    "desc": "Wildlife observations from the community, browsable by species, equipment and identification status.",
+    "mapMode": "Map view",
+    "share": "Add observation",
+    "searchPlaceholder": "Search animals, places…",
+    "count": "{n} photos",
+    "needsId": "Needs ID",
+    "loadFailed": "Couldn't load photos",
+    "noMatch": "No matching photos",
+    "noMatchHint": "Adjust your search or filters.",
+    "empty": "No observations yet",
+    "emptyHint": "",
+    "views": {
+      "latest": "Latest",
+      "popular": "Popular",
+      "needs-id": "Needs ID",
+      "critique": "Critique requested"
+    },
+    "emptyViews": {
+      "latest": "No observations yet",
+      "popular": "No observations yet",
+      "needs-id": "No observations awaiting identification",
+      "critique": "No photos are requesting critique"
+    },
+    "needsIdIntro": "These observations don’t yet have an agreed identification. ID mode lets you review each photo with its field data and add an identification directly.",
+    "identifyMode": "Open ID mode",
+    "critiqueIntro": "The photographers would like feedback on composition, light, focus and moment. Please give specific reasons.",
+    "equipment": "Equipment",
+    "allEquipment": "All equipment",
+    "bodies": "Bodies",
+    "lenses": "Lenses",
+    "shotWithLens": "Lens",
+    "shotWithBody": "Body",
+    "challengeBanner": {
+      "open": "Photo challenge · open for entries",
+      "voting": "Photo challenge · voting"
+    },
+    "atPlace": "Place",
+    "activities": "Activities",
+    "allActivities": "All photo challenges",
+    "wallDesc": "Photographs members have taken in the field."
+  },
+  "photo": {
+    "notFound": "Photo not found",
+    "notFoundHint": "The photographer may have removed it.",
+    "backToGallery": "Back to the gallery",
+    "loadFailed": "Couldn't load",
+    "fullscreen": "View full screen",
+    "prev": "Previous",
+    "next": "Next",
+    "nth": "Photo {n}",
+    "takenAt": "Taken {date}",
+    "hiddenLocation": "The author chose not to share the location",
+    "exploreOnMap": "Explore on map",
+    "fuzzedOwner": "Others only see an approximate ~10 km area",
+    "fuzzedViewer": "Location approximated to ~10 km to protect wildlife",
+    "publishedOn": "Published {date}",
+    "moreBy": "More from {name}",
+    "deleteTitle": "Delete this observation?",
+    "deleteMessage": "Photos, comments, identifications and likes will be permanently deleted.",
+    "deleted": "Observation deleted",
+    "fieldData": "Field data",
+    "fromTrip": "Shot on the field trip: {title}",
+    "zoomHint": "Click to zoom in on detail",
+    "takenAtLocal": "Taken {date} (local time, {zone})",
+    "captive": "Captive or managed animal",
+    "captiveHint": "Not counted in distributions or place statistics.",
+    "place": "Place",
+    "moreAt": "More from {name}",
+    "fromOuting": "Field journal: {title}"
+  },
+  "identify": {
+    "title": "Identification",
+    "desc": "Add your identification. When two or more observers agree, the record becomes community-confirmed.",
+    "suggest": "Suggest an ID",
+    "update": "Update my ID",
+    "withdraw": "Withdraw",
+    "commentPlaceholder": "Why? (optional) e.g. bill shape, plumage, habitat…",
+    "submit": "Submit ID",
+    "submitted": "Identification submitted",
+    "withdrawn": "Identification withdrawn",
+    "agrees": "Agrees",
+    "differs": "Different ID",
+    "none": "No identifications yet.",
+    "signIn": "Sign in to help identify"
+  },
+  "photoForm": {
+    "eyebrow": "Share",
+    "titleNew": "New observation",
+    "titleEdit": "Edit observation",
+    "intro": "Tag the species and location to include the record in the field guide and on the map.",
+    "noPermission": "You don't have permission to edit this observation",
+    "photos": "Photos",
+    "photosHint": "The first photo is the cover — reorder with the arrows. Capture time, location and camera settings are read automatically.",
+    "autofilled": "Filled in from your photo: {fields}. You can edit them below.",
+    "fields": {
+      "takenAt": "date taken",
+      "location": "location",
+      "camera": "camera"
+    },
+    "observation": "Observation",
+    "species": "Species (optional, but strongly recommended)",
+    "speciesHint": "Tagged photos appear in the field guide and your life list, and others can help confirm the ID.",
+    "titleLabel": "Title",
+    "titlePlaceholder": "e.g. Red fox at the snow line",
+    "story": "Notes",
+    "storyPlaceholder": "Conditions, behaviour, habitat…",
+    "takenAt": "Date taken",
+    "camera": "Camera",
+    "cameraEmpty": "Read automatically from photos with EXIF data",
+    "location": "Location",
+    "precision": "Location visibility",
+    "sensitiveLocked": "{name} is a sensitive species — to protect its habitat, the exact location can't be public.",
+    "ethics": "I confirm I didn't feed, bait or disturb wildlife for this photo, and I follow the <a href=\"{href}\" target=\"_blank\">community guidelines</a>.",
+    "ethicsRequired": "Please confirm the field ethics",
+    "published": "Observation published",
+    "updated": "Observation updated",
+    "errors": {
+      "images": "Upload at least one photo",
+      "titleMin": "Title must be at least 2 characters",
+      "titleMax": "Title can be at most 40 characters",
+      "descMin": "Description must be at least 10 characters",
+      "descMax": "Description can be at most 1000 characters",
+      "future": "The date can't be in the future",
+      "pickLocation": "Pick the location on the map",
+      "locationName": "Enter a place name"
+    },
+    "critique": "Ask for critique",
+    "critiqueHint": "Other photographers can score composition, light, focus and moment, and leave specific suggestions.",
+    "trip": "Add to a field trip album",
+    "tripHint": "Photos taken on a field trip you joined can be added to its album.",
+    "noTrip": "Don’t add",
+    "recordAndRights": "Record and rights",
+    "captive": "Captive or managed animal",
+    "captiveHint": "Animals in zoos, breeding centres or rescue facilities. Not counted in distributions or place statistics, and never community-confirmed.",
+    "license": "Photo licence",
+    "licenseHint": "How others may use this photo. CC licences require credit to you."
+  },
+  "precision": {
+    "EXACT": {
+      "label": "Exact location",
+      "hint": "Show the precise spot on the map"
+    },
+    "APPROX": {
+      "label": "Approximate (~10 km)",
+      "hint": "Only show the general area to protect wildlife"
+    },
+    "HIDDEN": {
+      "label": "Hidden",
+      "hint": "Not shown on the map — only the place name"
+    }
+  },
+  "upload": {
+    "addMore": "Add photos",
+    "dropzone": "Drag photos here, or click to choose",
+    "rules": "JPG / PNG / WEBP / HEIC, up to 10 MB each, max {max}",
+    "privacy": "Photos are resized and GPS metadata is removed before upload to protect locations",
+    "uploading": "Uploading…",
+    "cover": "Cover",
+    "moveLeft": "Move left",
+    "moveRight": "Move right",
+    "unsupported": "Only JPG, PNG, WEBP and HEIC images are supported",
+    "tooBig": "{n} image(s) over 10 MB were skipped",
+    "tooMany": "You can upload up to {max} photos",
+    "failed": "Upload failed",
+    "imageTooBig": "Images must be under 10 MB",
+    "editorUploading": "Uploading image…"
+  },
+  "map": {
+    "searchPlaceholder": "Search a place, e.g. Kenting, Shiretoko…",
+    "searching": "Searching…",
+    "hint": "Click the map to drop a pin; drag it to fine-tune.",
+    "locationName": "Place name",
+    "locationNamePlaceholder": "Filled in automatically — you can edit it",
+    "noName": "No place name found here — please type one."
+  },
+  "community": {
+    "eyebrow": "Community",
+    "title": "Community",
+    "desc": "Discussions on technique, identification and field notes.",
+    "newPoll": "Create a poll",
+    "newPost": "Start a discussion",
+    "tabs": {
+      "posts": "Discussions",
+      "polls": "Polls"
+    },
+    "searchPlaceholder": "Search discussions…",
+    "loadFailed": "Couldn't load discussions",
+    "noPosts": "No discussions found",
+    "noPostsFiltered": "Adjust your filters.",
+    "noPostsHint": "No posts yet.",
+    "popularTags": "Popular tags",
+    "rules": "Community guidelines",
+    "rule1": "Be kind and respectful",
+    "rule2": "Never reveal exact locations of endangered species",
+    "rule3": "No feeding, baiting or disturbing wildlife",
+    "pollFilters": {
+      "active": "Active",
+      "popular": "Popular",
+      "ended": "Ended",
+      "voted": "Voted",
+      "mine": "Mine"
+    },
+    "pollsLoadFailed": "Couldn't load polls",
+    "noPolls": "No polls here yet",
+    "noPollsHint": "No polls yet."
+  },
+  "post": {
+    "back": "Discussions",
+    "notFound": "Discussion not found",
+    "notFoundHint": "The author may have deleted it.",
+    "deleteTitle": "Delete this discussion?",
+    "deleteMessage": "The post and all its comments will be permanently deleted.",
+    "deleted": "Discussion deleted"
+  },
+  "postForm": {
+    "titleNew": "Start a discussion",
+    "titleEdit": "Edit discussion",
+    "noPermission": "You don't have permission to edit this post",
+    "edit": "Write",
+    "preview": "Preview",
+    "titleLabel": "Title",
+    "titlePlaceholder": "Title",
+    "content": "Content",
+    "contentPlaceholder": "Body (images supported)",
+    "tags": "Tags (optional)",
+    "untitled": "(No title)",
+    "noContent": "(No content yet)",
+    "published": "Discussion published",
+    "updated": "Discussion updated",
+    "errors": {
+      "titleMin": "Title must be at least 2 characters",
+      "titleMax": "Title can be at most 60 characters",
+      "content": "Content must be at least 5 characters"
+    }
+  },
+  "poll": {
+    "all": "All polls",
+    "notFound": "Poll not found",
+    "votedBadge": "Voted",
+    "people": "{n} voters",
+    "endedAt": "Ended {date}",
+    "endsAt": "{left} · ends {date}",
+    "participants": "{n} participants",
+    "options": "Options",
+    "lockHint": "Results are shown after you vote. Votes can't be changed.",
+    "vote": "Vote",
+    "voting": "Submitting…",
+    "signInToVote": "Sign in to vote",
+    "votes": "{n} votes",
+    "alreadyVoted": "You've already voted",
+    "voted": "Vote recorded",
+    "deleteTitle": "Delete this poll?",
+    "deleteMessage": "All votes will be deleted too.",
+    "deleted": "Poll deleted",
+    "remove": "Delete poll"
+  },
+  "pollForm": {
+    "title": "Create a poll",
+    "intro": "Polls can’t be edited once published — please check the question and options first.",
+    "question": "Question",
+    "questionPlaceholder": "e.g. Which species would you most like to photograph next?",
+    "description": "Details (optional)",
+    "options": "Options (2–8)",
+    "option": "Option {n}",
+    "removeOption": "Remove option",
+    "addOption": "Add option",
+    "duration": "Duration",
+    "durations": {
+      "1": "1 day",
+      "3": "3 days",
+      "7": "1 week",
+      "14": "2 weeks",
+      "30": "1 month"
+    },
+    "endsOn": "Ends {date}",
+    "creating": "Creating…",
+    "created": "Poll published",
+    "errors": {
+      "titleMin": "Question must be at least 4 characters",
+      "titleMax": "Question can be at most 80 characters",
+      "descMax": "Details can be at most 500 characters",
+      "emptyOption": "Options can't be empty",
+      "duplicate": "Options must be unique"
+    }
+  },
+  "comments": {
+    "title": "Comments",
+    "placeholder": "Write a comment",
+    "send": "Post comment",
+    "sending": "Posting…",
+    "signInPrompt": "<a>Sign in</a> to join the conversation.",
+    "signIn": "Sign in",
+    "signInSuffix": " to join the conversation.",
+    "empty": "No comments yet.",
+    "loadMore": "Load more comments",
+    "deleteTitle": "Delete this comment?",
+    "deleteMessage": "This can't be undone.",
+    "deleted": "Comment deleted",
+    "delete": "Delete comment"
+  },
+  "like": {
+    "like": "Like",
+    "unlike": "Unlike",
+    "signIn": "Sign in to like"
+  },
+  "bookmark": {
+    "add": "Save",
+    "remove": "Unsave",
+    "added": "Saved",
+    "removed": "Removed from saved",
+    "signIn": "Sign in to save"
+  },
+  "follow": {
+    "follow": "Follow",
+    "following": "Following",
+    "unfollow": "Unfollow",
+    "followers": "Followers",
+    "followingCount": "Following",
+    "signIn": "Sign in to follow"
+  },
+  "report": {
+    "action": "Report",
+    "title": "Report content",
+    "desc": "Choose a reason. We review reports within 24 hours and never reveal who reported.",
+    "reasons": {
+      "SPAM": "Spam or advertising",
+      "HARASSMENT": "Harassment or bullying",
+      "INAPPROPRIATE": "Inappropriate or disturbing content",
+      "WILDLIFE_HARM": "Harming, feeding or disturbing wildlife",
+      "SENSITIVE_LOCATION": "Reveals a sensitive species' location",
+      "COPYRIGHT": "Copyright infringement",
+      "OTHER": "Something else"
+    },
+    "note": "Details (optional)",
+    "submit": "Submit report",
+    "submitted": "Report received. We’ll review it shortly.",
+    "signIn": "Sign in to report"
+  },
+  "block": {
+    "block": "Block this user",
+    "unblock": "Unblock",
+    "confirmTitle": "Block {name}?",
+    "confirmMessage": "You won't see each other's content, and they won't be able to comment on or follow you. You can unblock anytime in Settings.",
+    "blocked": "Blocked {name}",
+    "unblocked": "Unblocked"
+  },
+  "feed": {
+    "title": "Following",
+    "desc": "The latest records from people you follow.",
+    "empty": "Nothing here yet",
+    "emptyHint": "Follow other photographers to see their new observations here.",
+    "discover": "Explore the gallery"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "unread": "Notifications ({n} unread)",
+    "markAll": "Mark all as read",
+    "empty": "No notifications.",
+    "unreadDot": "Unread",
+    "LIKE": "<b>{actor}</b> liked your {noun}",
+    "COMMENT": "<b>{actor}</b> commented on your {noun}",
+    "FOLLOW": "<b>{actor}</b> started following you",
+    "IDENTIFICATION": "<b>{actor}</b> identified your {noun}",
+    "nouns": {
+      "photo": "observation",
+      "community": "post",
+      "article": "story",
+      "default": "post",
+      "trip": "trip"
+    },
+    "ANSWER_ACCEPTED": "<b>{actor}</b> marked your reply as the best answer",
+    "CRITIQUE": "<b>{actor}</b> critiqued your photo",
+    "TRIP_JOINED": "<b>{actor}</b> joined your field trip",
+    "TRIP_CONFIRMED": "You’ve moved from the waitlist to the confirmed list"
+  },
+  "auth": {
+    "loginTitle": "Sign in",
+    "loginDesc": "Sign in to add observations and take part in discussions and identification.",
+    "loginCaption": "Shiretoko, Hokkaido · Red fox",
+    "email": "Email",
+    "password": "Password",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "forgot": "Forgot password?",
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "noAccount": "New to WildLens?",
+    "signUpFree": "Create a free account",
+    "missing": "Enter your email and password",
+    "failed": "Sign-in failed. Please try again.",
+    "welcomeBack": "Signed in as {name}",
+    "registerTitle": "Create an account",
+    "registerDesc": "Create an account to keep your observations and species list.",
+    "registerCaption": "Guandu Nature Park, Taipei · Common kingfisher",
+    "steps": {
+      "account": "Account",
+      "password": "Password",
+      "profile": "Profile"
+    },
+    "stepsLabel": "Sign-up steps",
+    "displayName": "Display name",
+    "displayNamePlaceholder": "Shown publicly",
+    "confirmPassword": "Confirm password",
+    "pw": {
+      "length": "At least 8 characters",
+      "letter": "Contains a letter",
+      "digit": "Contains a number"
+    },
+    "avatar": "Choose an avatar colour",
+    "avatarN": "Colour {n}",
+    "interests": "Topics you're interested in (optional)",
+    "agree": "I agree to the <a href=\"{terms}\" target=\"_blank\">Terms of Service</a> and <a href=\"{privacy}\" target=\"_blank\">Privacy Policy</a>",
+    "mustAgree": "Please accept the Terms and Privacy Policy",
+    "prev": "Back",
+    "next": "Next",
+    "finish": "Create account",
+    "haveAccount": "Already have an account?",
+    "welcome": "Account created: {name}",
+    "verifySent": "We've sent a verification email to {email}",
+    "errors": {
+      "email": "Enter a valid email address",
+      "emailTaken": "This email is already registered",
+      "username": "Name must be 2–20 characters",
+      "weak": "Password is too weak",
+      "mismatch": "Passwords don't match"
+    },
+    "verify": {
+      "title": "Verify email",
+      "verifying": "Verifying…",
+      "success": "Email verified",
+      "successHint": "You can now use everything WildLens offers.",
+      "failed": "This verification link is invalid or has expired",
+      "failedHint": "Sign in and request a new verification email.",
+      "banner": "Check {email} and verify your address to start publishing.",
+      "resend": "Resend",
+      "resent": "Verification email sent"
+    },
+    "forgotTitle": "Forgot password",
+    "forgotDesc": "Enter the email you signed up with and we'll send you a reset link.",
+    "sendLink": "Send reset link",
+    "linkSent": "If that email is registered, a reset link will arrive in a few minutes.",
+    "resetTitle": "Set a new password",
+    "newPassword": "New password",
+    "resetSubmit": "Update password",
+    "resetDone": "Password updated. Please sign in again.",
+    "resetInvalid": "This reset link is invalid or has expired",
+    "backToLogin": "Back to sign in",
+    "orEmail": "or use your email"
+  },
+  "profile": {
+    "notFound": "User not found",
+    "noBio": "No bio yet.",
+    "joined": "Joined {date}",
+    "likesReceived": "Likes received",
+    "editProfile": "Edit profile",
+    "tabs": {
+      "photos": "Observations",
+      "species": "Species list",
+      "posts": "Discussions",
+      "polls": "Polls",
+      "style": "Shooting stats",
+      "outings": "Field journals",
+      "identifications": "Identifications",
+      "articles": "Articles"
+    },
+    "emptyMine": "Nothing published yet",
+    "empty": "Nothing here yet",
+    "lifeEmptyMine": "Your species list is empty",
+    "lifeEmpty": "No species recorded yet",
+    "lifeEmptyHint": "Tag species when you share observations and they'll be added here.",
+    "lifeCount": "<b>{n}</b> species recorded",
+    "firstRecorded": "First {date} · {n} photo | First {date} · {n} photos",
+    "specialties": "Specialties",
+    "places": "Frequent places",
+    "trips": "Trips joined",
+    "newOuting": "Write a field journal",
+    "life": {
+      "yearCount": "<b>{n}</b> species recorded in {year}",
+      "years": "Years",
+      "allYears": "All",
+      "groups": "Species per group",
+      "groupsShort": "Groups"
+    },
+    "ids": {
+      "total": "Identifications",
+      "agreeing": "Match the record now",
+      "hint": "“Match” means the identified species is the observation’s current species.",
+      "recent": "Recent identifications",
+      "matches": "Matches",
+      "differs": "Differs",
+      "empty": "No identifications yet",
+      "emptyHint": "Help confirm species on other people’s observations in identify mode; they will be listed here.",
+      "start": "Open identify mode"
+    },
+    "system": {
+      "body": "This account holds observations imported from iNaturalist; it is not a member. The photos and records belong to their original observers on iNaturalist.",
+      "license": "Only CC0 and CC BY records are imported. Every observation page names the original observer, the licence and links to the original record.",
+      "grade": "Species keep their iNaturalist research grade. To dispute an identification, add one on the original record.",
+      "location": "Locations of sensitive species keep iNaturalist’s obscuring; WildLens never restores or infers them."
+    }
+  },
+  "bookmarks": {
+    "title": "Saved",
+    "desc": "Observations, discussions and stories you've saved.",
+    "tabs": {
+      "photo": "Observations",
+      "community": "Discussions",
+      "article": "Stories"
+    },
+    "empty": "Nothing saved yet",
+    "emptyHint": "Tap Save on an observation, discussion or story to keep it here."
+  },
+  "settings": {
+    "eyebrow": "Settings",
+    "title": "Account settings",
+    "profile": "Profile",
+    "avatar": "Avatar",
+    "username": "Display name",
+    "email": "Email",
+    "verified": "Verified",
+    "unverified": "Unverified",
+    "bio": "Bio",
+    "bioPlaceholder": "Subjects, home region or equipment",
+    "interests": "Interests",
+    "language": "Interface & email language",
+    "saved": "Profile updated",
+    "password": "Change password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmPassword": "Confirm new password",
+    "passwordRule": "At least 8 characters, including a letter and a number.",
+    "updatePassword": "Update password",
+    "updatingPassword": "Updating…",
+    "passwordUpdated": "Password updated",
+    "blocked": "Blocked users",
+    "noBlocked": "You haven't blocked anyone.",
+    "data": "Your data",
+    "export": "Download my data",
+    "exportHint": "Download your profile and all your content as JSON.",
+    "exporting": "Preparing…",
+    "dangerZone": "Delete account",
+    "deleteHint": "Your observations, posts, comments, polls and uploaded images will be permanently deleted. This can't be undone.",
+    "deleteAccount": "Permanently delete my account",
+    "deleteConfirmTitle": "Delete your account?",
+    "deletePassword": "Enter your password to confirm",
+    "deleted": "Account deleted",
+    "errors": {
+      "username": "Name must be 2–20 characters",
+      "bio": "Bio can be at most 300 characters",
+      "current": "Enter your current password",
+      "weak": "New password needs 8+ characters with a letter and a number",
+      "mismatch": "New passwords don't match"
+    },
+    "welcomeTitle": "Account created",
+    "welcomeBody": "Confirm your display name and choose topics to follow; recommendations are based on them.",
+    "setPassword": "Set a password",
+    "setPasswordHint": "You sign in with Google. Set a password to also sign in with your email.",
+    "passwordSet": "Password set",
+    "deleteEmail": "Type your email ({email}) to confirm",
+    "google": {
+      "title": "Sign-in methods",
+      "linkedAs": "Connected — you can sign in with Google",
+      "notLinked": "Not connected. Connect it for one-click sign-in.",
+      "linked": "Google account connected",
+      "unlink": "Disconnect",
+      "unlinkTitle": "Disconnect Google?",
+      "unlinkMessage": "You will need your email and password to sign in.",
+      "unlinked": "Google disconnected",
+      "needPassword": "Set a password before disconnecting Google."
+    },
+    "avatarPhoto": {
+      "upload": "Upload a photo",
+      "replace": "Replace photo",
+      "remove": "Remove photo",
+      "uploading": "Uploading…",
+      "orTone": "Or use a letter avatar and pick a colour:",
+      "type": "Please choose an image file",
+      "size": "Photos must be under {mb} MB"
+    },
+    "homeArea": "Home area",
+    "homeAreaNone": "Not set",
+    "homeAreaHint": "Shown on your profile, and later used to suggest local species and trips.",
+    "specialties": "Specialties"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "About WildLens",
+    "intro": "WildLens is an observation platform for wildlife photographers. Each photo becomes a record with species, time and place, building a field guide and distribution data; the platform adds light planning, scouting and community identification, and protects sensitive locations by default.",
+    "featuresTitle": "What WildLens offers",
+    "features": {
+      "record": {
+        "title": "Record observations",
+        "text": "Capture time, location and camera settings are read from EXIF on upload; tag the species to create an observation."
+      },
+      "guide": {
+        "title": "Field guide and distribution",
+        "text": "Conservation status, seasonality and distribution maps compiled from community records."
+      },
+      "community": {
+        "title": "Identification and critique",
+        "text": "Observers confirm species together to make records reliable; photographers can request critique on composition, light, focus and moment."
+      },
+      "light": {
+        "title": "Light planning and scouting",
+        "text": "Sunrise and sunset, golden and blue hours and moon phase for any location, plus when nearby species are recorded."
+      },
+      "challenges": {
+        "title": "Photo challenges",
+        "text": "Regular photographic themes; when entries close, the community votes for the top three."
+      },
+      "trips": {
+        "title": "Field trips",
+        "text": "Outings organised by members, with meeting point, target species and the day’s light."
+      }
+    },
+    "ethicsEyebrow": "Field Ethics",
+    "ethicsTitle": "Field ethics",
+    "ethicsIntro": "A photograph should never come at the cost of an animal’s welfare. Please follow these principles when sharing on WildLens.",
+    "rules": {
+      "distance": {
+        "title": "Keep your distance",
+        "text": "Use a long lens and keep your distance. If an animal stops feeding, becomes alert or moves away, you are too close."
+      },
+      "noBait": {
+        "title": "No feeding, no baiting",
+        "text": "Feeding, bait and call playback change behaviour and can put animals at risk."
+      },
+      "sensitive": {
+        "title": "Protect sensitive sites",
+        "text": "Use a fuzzed location when sharing endangered species, breeding sites or nests."
+      },
+      "trace": {
+        "title": "Leave No Trace",
+        "text": "Follow Leave No Trace principles: pack out all waste, stay on existing trails and minimise your impact on habitat."
+      }
+    },
+    "privacyTitle": "Location privacy",
+    "privacyText": "GPS data is stripped from photos on your device before upload; you choose exact, approximate or hidden locations; sensitive species are always shown only as a ~10 km area.",
+    "qualityTitle": "Data quality grades",
+    "qualityIntro": "Each observation is graded by the completeness of its field data and the community identification. Community-confirmed records can serve as reference data on distribution."
+  },
+  "legal": {
+    "updated": "Last updated: {date}",
+    "draftNotice": "This is a pre-launch draft and should be reviewed by legal counsel before publication."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page doesn’t exist or has been removed.",
+    "home": "Back to home",
+    "explore": "Explore the map",
+    "error": "Something went wrong",
+    "errorText": "Please try again, or head back home."
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "checkForm": "Please check the highlighted fields",
+    "network": "Cannot reach the server"
+  },
+  "leave": {
+    "title": "Discard unsaved changes?",
+    "message": "If you leave, what you've entered on this page will be lost."
+  },
+  "exif": {
+    "iso": "ISO",
+    "focal": "Focal",
+    "aperture": "Aperture",
+    "shutter": "Shutter"
+  },
+  "forum": {
+    "title": "Discussions",
+    "desc": "Technique, equipment, identification and field notes.",
+    "newTopic": "New topic",
+    "boards": "Boards",
+    "allBoards": "All boards",
+    "topics": "{n} topics",
+    "latestIn": "latest {time}",
+    "sort": {
+      "activity": "Latest activity",
+      "latest": "Newest",
+      "popular": "Popular"
+    },
+    "filters": {
+      "all": "All statuses",
+      "unanswered": "No replies",
+      "unsolved": "Unsolved",
+      "solved": "Solved"
+    },
+    "type": {
+      "DISCUSSION": "Discussion",
+      "QUESTION": "Question"
+    },
+    "typeHint": {
+      "DISCUSSION": "Share experiences, tips or ideas",
+      "QUESTION": "Ask for help and mark the best answer"
+    },
+    "pinned": "Pinned",
+    "locked": "Locked",
+    "solved": "Solved",
+    "question": "Question",
+    "replies": "Replies",
+    "views": "Views",
+    "activity": "Activity",
+    "topic": "Topic",
+    "noTopics": "No topics here yet",
+    "noTopicsHint": "No discussions yet.",
+    "noMatch": "No matching topics",
+    "loadFailed": "Couldn't load topics",
+    "searchPlaceholder": "Search topics…",
+    "sidebar": {
+      "contributors": "Active this week",
+      "contributorScore": "{n} pts",
+      "polls": "Open polls",
+      "allPolls": "All polls",
+      "guidelines": "Community guidelines",
+      "tags": "Trending tags",
+      "rulesSummary": "Be kind, protect sensitive locations, never bait or disturb wildlife.",
+      "trips": "Upcoming trips"
+    },
+    "thread": {
+      "back": "Back to {board}",
+      "op": "Author",
+      "reply": "Reply",
+      "replyTo": "Reply to {name}",
+      "replyPlaceholder": "Write a reply… (Ctrl/⌘ + Enter to send)",
+      "send": "Post reply",
+      "edit": "Edit",
+      "save": "Save",
+      "edited": "edited",
+      "acceptAnswer": "Mark as best answer",
+      "unaccept": "Unmark best answer",
+      "accepted": "Best answer",
+      "acceptedBy": "The author has accepted an answer",
+      "jumpToAnswer": "Jump to answer ↓",
+      "sort": {
+        "oldest": "Oldest",
+        "newest": "Newest",
+        "top": "Top"
+      },
+      "repliesCount": "{n} replies",
+      "showReplies": "Show {n} replies",
+      "hideReplies": "Hide replies",
+      "lockedNotice": "This topic is locked. New replies are disabled.",
+      "pin": "Pin",
+      "unpin": "Unpin",
+      "lock": "Lock topic",
+      "unlock": "Unlock",
+      "moderated": "Topic updated",
+      "participants": "Participants",
+      "started": "Started {date}",
+      "lastReply": "Last reply {time}",
+      "related": "More in this board",
+      "acceptedToast": "Marked as best answer",
+      "signInToReply": "Sign in to reply",
+      "empty": "No replies yet."
+    },
+    "form": {
+      "board": "Board",
+      "boardPlaceholder": "Choose a board",
+      "type": "Type",
+      "errors": {
+        "board": "Please choose a board"
+      }
+    },
+    "allTopics": "All topics",
+    "boardNotFound": "Board not found",
+    "statusFilter": "Status filter",
+    "taggedWith": "Tagged #{tag}",
+    "unsolvedQuestion": "Unsolved",
+    "languageFilter": "Language",
+    "languages": {
+      "all": "All languages"
+    }
+  },
+  "languages": {
+    "zh-TW": "Chinese",
+    "en": "English"
+  },
+  "translate": {
+    "translate": "Translate to English",
+    "showOriginal": "Show original",
+    "loading": "Translating…",
+    "machine": "Machine translated"
+  },
+  "charts": {
+    "hoursAria": "Observations by hour, peaking at {h}:00"
+  },
+  "challenge": {
+    "title": "Photo challenges",
+    "desc": "One photographic theme per round. When entries close, the community votes for the top three.",
+    "loadFailed": "Couldn’t load challenges",
+    "notFound": "Challenge not found",
+    "how": {
+      "enter": {
+        "title": "Enter",
+        "text": "Enter up to 3 of your own observations."
+      },
+      "vote": {
+        "title": "Blind vote",
+        "text": "Counts stay hidden while voting is open; 3 votes each, not for your own entries."
+      },
+      "results": {
+        "title": "Results",
+        "text": "The top three are announced when voting closes and kept on the challenge page."
+      }
+    },
+    "groups": {
+      "active": "Running now",
+      "upcoming": "Coming up",
+      "past": "Past challenges"
+    },
+    "phase": {
+      "upcoming": "Coming up",
+      "open": "Open for entries",
+      "voting": "Voting",
+      "ended": "Results"
+    },
+    "deadline": {
+      "upcoming": "Starts in {left}",
+      "open": "Entries close in {left}",
+      "voting": "Voting closes in {left}",
+      "ended": ""
+    },
+    "timeline": {
+      "start": "Start",
+      "submitEnd": "Entries close",
+      "voteEnd": "Results"
+    },
+    "cta": {
+      "enter": "Enter the challenge",
+      "vote": "Vote"
+    },
+    "entries": "{n} entries",
+    "participants": "{n} photographers",
+    "entriesLabel": "Entries",
+    "participantsLabel": "Photographers",
+    "groupOnly": "This round is limited to: {group}",
+    "entryLimitReached": "Entry limit reached",
+    "myEntries": "You’ve entered {n}/{max}",
+    "votesLeft": "You have {n}/{max} votes left",
+    "signInToEnter": "Sign in to enter",
+    "signInToVote": "Sign in to vote",
+    "results": "Winning photos",
+    "place": {
+      "1": "First place",
+      "2": "Second place",
+      "3": "Third place"
+    },
+    "voteCount": "{n} votes",
+    "allEntries": "All entries",
+    "sort": {
+      "top": "Most votes",
+      "recent": "Newest"
+    },
+    "blindVoting": "Voting is blind — counts are revealed with the results.",
+    "notStarted": "This challenge hasn’t started yet",
+    "noEntries": "No entries yet.",
+    "vote": "Vote",
+    "voted": "Voted",
+    "mine": "Your entry",
+    "withdraw": "Withdraw",
+    "withdrawTitle": "Withdraw this entry?",
+    "rules": "Rules",
+    "ethics": "All entries must follow our guidelines and field ethics: the animal’s welfare always comes before the photo.",
+    "pickTitle": "Choose a photo to enter",
+    "pickHint": "{n} entries left",
+    "noPhotos": "No observations available to enter",
+    "alreadyIn": "Already entered",
+    "entered": "Entry submitted",
+    "viewPhoto": "View photo"
+  },
+  "trip": {
+    "eyebrow": "Field Trips",
+    "title": "Field trips",
+    "desc": "Field trips organised by members, with meeting point, target species and the day’s light.",
+    "new": "Start a field trip",
+    "loadFailed": "Couldn’t load trips",
+    "notFound": "Trip not found",
+    "none": "No upcoming trips.",
+    "tabs": {
+      "upcoming": "Upcoming",
+      "mine": "My trips",
+      "past": "Past"
+    },
+    "empty": {
+      "upcoming": "No upcoming trips",
+      "mine": "You haven’t joined any trips yet",
+      "past": "No past trips yet"
+    },
+    "difficulty": {
+      "EASY": "Easy",
+      "MODERATE": "Moderate",
+      "HARD": "Challenging"
+    },
+    "status": {
+      "GOING": "Going",
+      "WAITLIST": "Waitlisted"
+    },
+    "spotsLeft": "{n}/{total} spots left",
+    "full": "Full · {n} waiting",
+    "wentCount": "{n} went",
+    "cancelled": "Cancelled",
+    "past": "Finished",
+    "organizedBy": "Organised by",
+    "targets": "Target species",
+    "speciesGuide": "Field guide",
+    "gear": "Suggested gear",
+    "album": "Trip album ({n})",
+    "albumHint": "Participants can add their photos to this trip’s album when uploading.",
+    "lightHint": "Early and late light is softer, and most animals are more active then.",
+    "localTime": "local time {zone}",
+    "directions": "Directions",
+    "calendar": "Add to calendar",
+    "goingOf": "{n}/{total} going",
+    "waitlistCount": "{n} on the waitlist",
+    "join": "Join this trip",
+    "joinWaitlist": "Join the waitlist",
+    "joined": "You’re registered",
+    "waitlisted": "You’re on the waitlist; we’ll notify you if a place opens",
+    "youreGoing": "You’re going on this trip",
+    "youreWaitlisted": "You’re on the waitlist",
+    "leave": "Leave trip",
+    "leaveTitle": "Leave this trip?",
+    "leaveMessage": "Your place will go to the next person on the waitlist.",
+    "cancel": "Cancel trip",
+    "cancelTitle": "Cancel this trip?",
+    "cancelMessage": "Everyone will see the trip as cancelled and its discussion will be locked.",
+    "members": "Who’s going",
+    "discussion": "Trip discussion",
+    "signInToJoin": "Sign in to join",
+    "form": {
+      "intro": "Set the meeting point, time and target species. The day’s light is shown alongside for planning.",
+      "title": "Trip name",
+      "titlePlaceholder": "e.g. Dawn birding walk at Guandu",
+      "meetingPoint": "Meeting point",
+      "date": "Date",
+      "start": "Start",
+      "end": "End",
+      "zoneHint": "Enter times in local time at the meeting point (about {zone}).",
+      "description": "Description",
+      "descriptionPlaceholder": "Route, schedule, anything people should know…",
+      "targets": "Target species (optional, up to 10)",
+      "capacity": "Group size",
+      "difficulty": "Difficulty",
+      "gearPlaceholder": "e.g. 400mm+ lens, monopod, insect repellent",
+      "publish": "Publish trip",
+      "created": "Trip published",
+      "lightPreview": "Pick a meeting point to see sunrise, golden hour and blue hour for the day.",
+      "ethics": "Please follow field ethics: keep your distance, no baiting or call playback, stay away from nests, and never share locations of sensitive species.",
+      "errors": {
+        "title": "At least 4 characters",
+        "description": "At least 10 characters",
+        "place": "Choose a meeting point",
+        "date": "Choose a date",
+        "time": "The end must be after the start",
+        "past": "The start time must be in the future"
+      },
+      "sections": {
+        "basics": "The basics",
+        "basicsHint": "Tell people at a glance what this trip is about.",
+        "when": "When & where",
+        "whenHint": "Times are local to the meeting point.",
+        "details": "Group settings",
+        "detailsHint": "Group size, difficulty and gear help people come prepared."
+      },
+      "lightTitle": "Light preview"
+    },
+    "onMap": "Map view",
+    "atPlace": "At {name}",
+    "outings": "Participants’ journals",
+    "outingsHint": "Field journals and observations written by participants on this trip.",
+    "countdown": {
+      "today": "Today",
+      "tomorrow": "Tomorrow",
+      "days": "In {n} days"
+    },
+    "count": "{n} trips",
+    "view": {
+      "list": "List",
+      "map": "Map"
+    },
+    "pinsCount": "{n} meeting points",
+    "facts": {
+      "date": "Date",
+      "time": "Time",
+      "difficulty": "Difficulty",
+      "spots": "Spots"
+    },
+    "spotsShort": "{n} left",
+    "fullShort": "Full",
+    "about": "About this trip",
+    "light": "Light on the day",
+    "meetingTitle": "Meeting point",
+    "signup": "Sign up",
+    "hosting": "You're hosting this trip",
+    "organizer": "Organizer",
+    "difficultyHint": {
+      "EASY": "Gentle route, good for beginners",
+      "MODERATE": "Hours of walking or some climbing",
+      "HARD": "Long distance, rough terrain or overnight"
+    }
+  },
+  "critique": {
+    "title": "Critique",
+    "requested": "The photographer is requesting critique: please score composition, light, focus and moment, with reasons.",
+    "notRequested": "The photographer isn’t asking for critique right now.",
+    "request": "Ask for critique",
+    "stopRequest": "Stop asking for critique",
+    "requestOn": "Critique requests turned on",
+    "requestOff": "Critique requests turned off",
+    "write": "Write a critique",
+    "edit": "Edit my critique",
+    "submit": "Post critique",
+    "saved": "Critique posted",
+    "signIn": "Sign in to critique",
+    "placeholder": "Be specific about what works and what could improve (at least 10 characters)",
+    "overall": "average of {n}",
+    "none": "No critiques yet.",
+    "count": "{n} critiques",
+    "aspects": {
+      "composition": "Composition",
+      "light": "Light",
+      "focus": "Focus",
+      "moment": "Moment"
+    },
+    "hints": {
+      "composition": "Subject placement, background, space",
+      "light": "Quality, direction, exposure",
+      "focus": "Sharpness, depth of field, focus point",
+      "moment": "Behaviour, posture, story"
+    },
+    "awaiting": "No critiques yet"
+  },
+  "light": {
+    "title": "Light planner",
+    "prevDay": "Previous day",
+    "nextDay": "Next day",
+    "today": "Today",
+    "now": "Now",
+    "morningBlue": "Morning blue",
+    "morningGolden": "Morning golden",
+    "eveningGolden": "Evening golden",
+    "eveningBlue": "Evening blue",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "dayLength": "{h} h of daylight",
+    "polar-day": "Midnight sun: the sun doesn’t set today.",
+    "polar-night": "Polar night: the sun doesn’t rise today.",
+    "zoneNote": "Times are local ({zone}).",
+    "moon": {
+      "new": "New moon",
+      "waxingCrescent": "Waxing crescent",
+      "firstQuarter": "First quarter",
+      "waxingGibbous": "Waxing gibbous",
+      "full": "Full moon",
+      "waningGibbous": "Waning gibbous",
+      "lastQuarter": "Last quarter",
+      "waningCrescent": "Waning crescent"
+    },
+    "phase": {
+      "golden": "Golden hour",
+      "blue": "Blue hour",
+      "day": "Daylight",
+      "night": "Night"
+    },
+    "localTime": "Local {time}",
+    "altitude": "Sun altitude",
+    "direction": "Sun bearing",
+    "dayTime": "Daytime",
+    "rel": {
+      "sunrise": "Sunrise",
+      "sunset": "Sunset"
+    },
+    "dir": {
+      "N": "N",
+      "NE": "NE",
+      "E": "E",
+      "SE": "SE",
+      "S": "S",
+      "SW": "SW",
+      "W": "W",
+      "NW": "NW"
+    },
+    "relLabel": "Sunrise / sunset",
+    "relative": "{m} min {dir} {event}",
+    "dirBefore": "before",
+    "dirAfter": "after"
+  },
+  "style": {
+    "summary": "Overview",
+    "observations": "observations",
+    "species": "species",
+    "medianFocal": "median focal length",
+    "peakHour": "favourite hour",
+    "since": "First observation: {date}",
+    "focal": "Focal lengths",
+    "buckets": {
+      "wide": "Wide–normal (<100mm)",
+      "mid": "Short tele (100–299mm)",
+      "tele": "Telephoto (300–499mm)",
+      "super": "Super-tele (500–799mm)",
+      "extreme": "Extreme (800mm+)"
+    },
+    "gear": "Gear",
+    "hours": "Time of day",
+    "months": "Time of year",
+    "empty": "Not enough shooting data yet"
+  },
+  "identifyMode": {
+    "title": "ID mode",
+    "desc": "Review observations awaiting identification, one at a time.",
+    "keys": "to move",
+    "empty": "No observations awaiting identification",
+    "emptyHint": "Every record has been confirmed by the community.",
+    "openPhoto": "Open the observation"
+  },
+  "area": {
+    "taiwan": "Taiwan",
+    "japan": "Japan",
+    "east-africa": "East Africa",
+    "europe": "Europe",
+    "north-america": "North America",
+    "oceania": "Oceania",
+    "other": "Other regions"
+  },
+  "license": {
+    "ALL_RIGHTS_RESERVED": "All rights reserved",
+    "CC0": "CC0 (public domain)",
+    "CC_BY": "CC BY 4.0",
+    "CC_BY_NC": "CC BY-NC 4.0"
+  },
+  "source": {
+    "importAccount": "iNaturalist import",
+    "systemBadge": "System",
+    "photoBy": "Photo: {name}",
+    "viewOriginal": "View the original on {source}",
+    "researchGrade": "{source} research grade",
+    "identifiedOn": "The species on this record reached research grade on {source}; the record and photos keep their original author’s licence. To suggest a different identification, use the original record.",
+    "suggestOnSource": "Suggest an ID on {source}",
+    "researchGradeShort": "Research grade"
+  },
+  "place": {
+    "seoSuffix": "Place",
+    "notFound": "Place not found",
+    "notFoundHint": "It may have been renamed, or it is still under review.",
+    "allPlaces": "All places",
+    "loadFailed": "Couldn’t load this place",
+    "breadcrumb": "Location",
+    "proposed": "Under review",
+    "stats": {
+      "observations": "observations",
+      "species": "species",
+      "last": "latest record"
+    },
+    "chart": {
+      "title": "Species by month",
+      "desc": "Each cell is the share of the month’s records here that are of the species; taller bars mean a larger share.",
+      "tooFew": "Monthly statistics appear once this place has at least {n} observations.",
+      "species": "Species",
+      "records": "Records",
+      "legend": "Share of the month’s records",
+      "noData": "No records that month",
+      "less": "Show fewer",
+      "all": "Show all {n} species"
+    },
+    "window": {
+      "title": "Shooting window",
+      "desc": "When records here were made (local time), against the light on the chosen date. Hours in golden and blue light are coloured.",
+      "speciesLabel": "Species",
+      "allSpecies": "All species",
+      "chartLabel": "Records per hour",
+      "share": "{n}% of records",
+      "summary": "{n} records with a capture time; {good}% fall in golden or blue light.",
+      "note": "Hours are local time ({zone}) across all years; light is for the chosen date."
+    },
+    "sun": {
+      "title": "Direction of light",
+      "desc": "Sunrise and sunset bearings on the chosen date. For front light stand with the sun behind you; for silhouettes, face it.",
+      "rise": "Sunrise",
+      "set": "Sunset",
+      "date": "Date",
+      "hint": "Drag the slider to see bearings through the year; the dashed line marks the place."
+    },
+    "recent": "Recent observations",
+    "allObservations": "View {n} observation | View all {n} observations",
+    "trips": "Trips held here",
+    "discussions": "Discussions",
+    "replies": "{n} reply | {n} replies",
+    "actions": {
+      "upload": "Upload an observation here",
+      "trip": "Plan a trip here"
+    },
+    "about": "About",
+    "access": "Getting there",
+    "guidelines": "Field etiquette",
+    "accessNote": "Check transport, opening hours and entry rules with the managing authority.",
+    "data": "Data",
+    "dataSummary": "Statistics on this page cover {n} observation, from {since}. | Statistics on this page cover {n} observations, the earliest from {since}.",
+    "dataSource": "{n} from {source} (1 observer). | {n} from {source} ({people} observers).",
+    "dataMembers": "{n} from WildLens members.",
+    "privacy": "Records of sensitive species, with blurred or hidden locations, and of captive animals are not included here.",
+    "photographers": "Regular photographers",
+    "nRecords": "{n} record | {n} records",
+    "focal": "Common focal lengths",
+    "nearby": "More places in {area}",
+    "distance": "{n} km",
+    "counts": "{n} observation · {s} species | {n} observations · {s} species",
+    "kind": {
+      "PROTECTED_AREA": "Protected area",
+      "WETLAND": "Wetland",
+      "FOREST": "Forest",
+      "COAST": "Coast",
+      "MOUNTAIN": "Mountains",
+      "URBAN_PARK": "Urban park",
+      "OTHER": "Other"
+    },
+    "outings": "Recent journals"
+  },
+  "placePicker": {
+    "label": "Place",
+    "attached": "This observation will be listed on the place page",
+    "inside": "This location is inside “{name}”.",
+    "use": "Use this place",
+    "nearby": "Places nearby:",
+    "search": "Search places",
+    "hint": "Pick an existing place to include the observation in its statistics; if there is none, the location name above is enough."
+  },
+  "outing": {
+    "eyebrow": "Field journal",
+    "seoSuffix": "Field journal",
+    "notFound": "Journal not found",
+    "notFoundHint": "It may have been deleted, or it hasn’t been published yet.",
+    "loadFailed": "Couldn’t load this journal",
+    "draftNotice": "This is an unpublished draft; only you can see it.",
+    "stats": {
+      "observations": "observations",
+      "species": "species",
+      "hours": "hours",
+      "km": "km"
+    },
+    "weatherSource": "Weather: Open-Meteo, for the time and place of the outing",
+    "weather": {
+      "cloud": "{n}% cloud",
+      "wind": "wind up to {n} km/h",
+      "rain": "{n} mm rain"
+    },
+    "moreBy": "More from {name}",
+    "observations": "Observations",
+    "notes": "Notes",
+    "checklist": "Species list",
+    "checklistCounts": "{n} species, {p} photographed",
+    "heardOnly": "heard only",
+    "noSpecies": "No species recorded yet.",
+    "placeLink": "Place",
+    "counts": "{obs} observation · {s} species | {obs} observations · {s} species",
+    "deleteTitle": "Delete this journal?",
+    "deleteMessage": "The journal will be deleted; its observations stay in your portfolio.",
+    "deleteDraftMessage": "The draft and its unpublished photos will be deleted. This can’t be undone.",
+    "deleted": "Journal deleted",
+    "speciesCount": "{n} species",
+    "table": {
+      "species": "Species",
+      "count": "Count",
+      "note": "Note"
+    },
+    "viewPhoto": "View the photo of this species"
+  },
+  "outingNew": {
+    "eyebrow": "Field journal",
+    "title": "Upload a field journal",
+    "intro": "Select the photos from a whole outing; they are sorted into outings and observations for you, and place and privacy are set once per outing.",
+    "drafts": "Unfinished drafts",
+    "draftObs": "{n} observation | {n} observations",
+    "resume": "Continue",
+    "drop": "Drop photos here, or click to choose",
+    "dropMore": "Add more photos",
+    "dropHint": "Use JPEGs exported from the camera files so capture time, GPS and gear are kept. Uploads are saved as a draft, so you can finish later.",
+    "reading": "Reading photo information…",
+    "summary": "{outings} outings, {obs} observations, {photos} photos",
+    "uploaded": "{done} / {total} uploaded",
+    "retry": "Retry {n} failed uploads",
+    "saving": "Saving draft…",
+    "saved": "Draft saved",
+    "saveFailed": "Couldn’t save the draft; retrying shortly",
+    "notSavedYet": "Saved as a draft once it has a title and location and the uploads are done",
+    "removeOuting": "Remove this outing",
+    "removeTitle": "Remove this outing?",
+    "removeMessage": "Its photos and draft will be deleted.",
+    "publish": "Publish {n} journal | Publish {n} journals",
+    "published": "{n} journal published | {n} journals published",
+    "rules": "Grouping: a new outing starts after a gap of more than 4 hours or 5 km; bursts within 60 seconds and 50 m become one observation, which you can merge or split afterwards."
+  },
+  "outingEdit": {
+    "eyebrow": "Field journal",
+    "title": "Edit journal",
+    "draftEyebrow": "Draft",
+    "draftTitle": "Continue your journal",
+    "publishedHint": "Edit the journal’s title, time, location, species list and notes here; edit individual observations on their own pages.",
+    "noPermission": "You can’t edit this journal",
+    "loadFailed": "Couldn’t load this journal",
+    "publish": "Publish journal",
+    "saved": "Journal updated"
+  },
+  "outingEditor": {
+    "untitled": "Untitled outing",
+    "nth": "Outing {n} of {total}",
+    "counts": "{obs} observation · {photos} photos | {obs} observations · {photos} photos",
+    "title": "Journal title",
+    "titlePlaceholder": "Journal title, e.g. Shorebirds at dawn, Guandu",
+    "observations": "Observations",
+    "observationsHint": "Drag a photo onto another observation to merge, or onto “new observation” to split. On touch screens, tap photos and use the bar above.",
+    "selected": "{n} selected",
+    "moveTo": "Move to…",
+    "toNew": "A new observation",
+    "toObservation": "No. {n}: {name}",
+    "toTray": "Unassigned",
+    "dragObservation": "Drag the whole observation onto another to merge them",
+    "nPhotos": "{n} photo | {n} photos",
+    "split": "One observation per photo",
+    "removeObservation": "Remove this observation (photos go to unassigned)",
+    "selectPhoto": "Select photo",
+    "obsTitle": "Title (optional; defaults to the species name)",
+    "dropNew": "Drop a photo here to start a new observation",
+    "tray": "{n} unassigned photos: drag them into an observation; unused photos are discarded on publishing.",
+    "trayEmpty": "Unassigned: drag photos you don’t need here.",
+    "discard": "Discard this photo",
+    "checklist": "Other species recorded",
+    "checklistHint": "Add species you saw or heard but didn’t photograph, so the journal’s list is complete. Photographed species are added on publishing.",
+    "checklistHintPublished": "The journal’s full species list; add counts, heard-only species and notes.",
+    "photographed": "photographed",
+    "count": "Count",
+    "heardOnly": "Heard only",
+    "note": "Note",
+    "notes": "Notes",
+    "notesPlaceholder": "Route, changes in the weather, behaviour, what worked…",
+    "start": "Start (local time)",
+    "end": "End (local time)",
+    "zone": "Times are in the location’s time zone, {zone}.",
+    "zoneUnknown": "Times will be shown in local time once the location is set.",
+    "location": "Location",
+    "unnamed": "Unnamed location",
+    "noGps": "These photos have no GPS data; pick the location on the map.",
+    "sensitiveNote": "Observations of sensitive species are always blurred and are not shown on the public journal.",
+    "issues": {
+      "title": "Add a journal title (at least 2 characters)",
+      "location": "Set the location and its name",
+      "uploading": "Photos are still uploading, or failed to upload",
+      "observation": "Observation {n} needs a species or a title",
+      "tooManyObservations": "A journal can have at most {max} observations; move extra photos to unassigned or remove them",
+      "trayFull": "At most {max} unassigned photos; discard the ones you don’t need",
+      "tooManyPhotos": "Observation {n} has more than {max} photos; split it"
+    },
+    "observationFull": "An observation can hold at most {max} photos",
+    "precisionCascade": "Making the location less public also applies to this journal’s observations that are more public; making it more public leaves each observation’s own setting."
+  },
+  "communityHub": {
+    "eyebrow": "Community",
+    "sections": {
+      "discuss": "Discussions",
+      "identify": "Help identify",
+      "critique": "Critiques",
+      "trips": "Trips",
+      "members": "Members"
+    },
+    "descriptions": {
+      "discuss": "Technique, gear, conservation and beginners’ questions — and polls.",
+      "identify": "Observations without a confirmed species. If you can tell, add an identification.",
+      "critique": "Work the photographers want feedback on. Be specific about composition, light and editing.",
+      "trips": "Field trips organised by members.",
+      "members": "Find photographers by home area and specialty."
+    },
+    "count": {
+      "identify": "{n} awaiting identification",
+      "critique": "{n} asking for critique"
+    },
+    "empty": {
+      "identify": "Nothing is awaiting identification",
+      "critique": "No one is asking for a critique right now"
+    },
+    "askCritique": "Share a photo for critique",
+    "memberSort": {
+      "active": "Most observations",
+      "species": "Most species",
+      "new": "Newest"
+    },
+    "allAreas": "All areas",
+    "allGroups": "All groups",
+    "searchMembers": "Search names…",
+    "membersFailed": "Could not load members",
+    "noMembers": "No members match",
+    "memberStats": {
+      "photos": "{n} observations",
+      "species": "{n} species",
+      "followers": "{n} followers"
+    },
+    "polls": "Polls"
+  }
+}
